@@ -1,0 +1,44 @@
+{
+  "format": "kristal.source-catalog/2.0.0",
+  "sources": [
+    {
+      "id": "source:prototype-conversation",
+      "title": "Prototype thématique élaboré dans la conversation",
+      "kind": "conversation_editorial_proposal",
+      "locator": "conversation:prototype-calendrier-thematique"
+    },
+    {
+      "id": "source:lectionnaire-canada-1992",
+      "title": "Felix Just, SJ, Lectionary: Sundays and Solemnities (1992 Canadian Edition)",
+      "url": "https://catholic-resources.org/Lectionary/1992Canada.htm",
+      "kind": "reference_historique",
+      "locator": "https://catholic-resources.org/Lectionary/1992Canada.htm"
+    },
+    {
+      "id": "source:normes-liturgiques",
+      "title": "Normes universelles de l’année liturgique et du calendrier",
+      "url": "https://www.catholicculture.org/culture/library/view.cfm?id=10842",
+      "kind": "reference_normative",
+      "locator": "https://www.catholicculture.org/culture/library/view.cfm?id=10842"
+    },
+    {
+      "id": "source:diocese-quimper",
+      "title": "Diocèse de Quimper et Léon, Saint Mélaine",
+      "url": "https://www.diocese-quimper.fr/les-saints/saint-melaine/",
+      "kind": "reference_locale",
+      "locator": "https://www.diocese-quimper.fr/les-saints/saint-melaine/"
+    },
+    {
+      "id": "source:extension-thematique-editoriale",
+      "title": "Extension thématique pratique et abstraite, dérivée du calendrier existant et de la demande de l’auteur",
+      "kind": "conversation_editorial_proposal",
+      "locator": "conversation:extension-collection-themes"
+    },
+    {
+      "id": "source:charte-contexte-conversation",
+      "title": "Charte de contexte et alternance horaire proposées dans la conversation",
+      "kind": "conversation_editorial_proposal",
+      "locator": "conversation:charte-ratings-heures-paires-impaires"
+    }
+  ]
+}

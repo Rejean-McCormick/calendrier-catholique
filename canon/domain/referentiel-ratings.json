@@ -1,0 +1,56 @@
+{
+  "kind": "referentiel_classification_contexte",
+  "version": "1.0",
+  "id": "RATING-CONTEXTE",
+  "charte_ref": "CHARTE-LIEUX-SACRES",
+  "statut": "proposition_editoriale_a_valider",
+  "sources": [
+    "source:charte-contexte-conversation"
+  ],
+  "principe": "Classe le contexte, jamais la personne, la valeur d’une croyance ou d’un thème. Les avertissements ne préjugent pas du contenu exact des passages. La classification est révisable avant publication ; aucune plage non validée ne doit être présentée comme approuvée.",
+  "axes": {
+    "enfants": {
+      "BIENVENUS": "Enfants bienvenus ; contenu et traitement adaptés aux familles.",
+      "ADMIS_CONDITIONS": "Enfants admis sous conditions ; accompagnement, capacité d’écoute et appréciation du contenu par le responsable.",
+      "ADULTES": "Adultes seulement (18+ dans le prototype)."
+    },
+    "posture_foi": {
+      "AFFIRMATIVE": "Communion dans la foi ; croyances non mises en débat.",
+      "LECTURE": "Transmission de textes ; aucune argumentation orale personnelle. Des passages divergents peuvent être choisis.",
+      "INTERPRETATIVE": "Partage et interprétations ; pas de mise en cause des croyances annoncées comme prémisses.",
+      "CRITIQUE": "Des croyances ou affirmations peuvent être examinées, contestées ou comparées respectueusement."
+    },
+    "contradiction": {
+      "0": "Aucune",
+      "1": "Faible",
+      "2": "Modérée",
+      "3": "Élevée"
+    },
+    "moderation": {
+      "LEGERE": "Accueil et rappel des règles",
+      "STRUCTUREE": "Responsable identifié, tours de parole si nécessaire",
+      "RENFORCEE": "Responsable qualifié, règles explicites, intervention en cas de tension"
+    },
+    "sensibilites": {
+      "SEXUALITE": "Sexualité / virginité",
+      "AVORTEMENT": "Avortement",
+      "VIOLENCE": "Violence, persécution, esclavage",
+      "DEUIL": "Mort, deuil ou souffrance",
+      "POLITIQUE": "Politique, pouvoir ou conflit institutionnel",
+      "DOCTRINE": "Question doctrinale ou croyance sensible",
+      "HISTORICITE": "Historicité et véracité des récits",
+      "SCIENCE": "Examen scientifique",
+      "DISCRIMINATION": "Discrimination, exclusion ou préjugés",
+      "INTIMITE": "Intimité et expériences personnelles"
+    }
+  },
+  "regles": [
+    "Les heures paires excluent la discussion et la prédication personnelle.",
+    "Les heures impaires autorisent les entrées, sorties et discussions libres respectueuses ; un débat structuré ou critique exige annonce préalable.",
+    "Aucune appartenance religieuse n’est exigée.",
+    "Les sujets explicites (avortement, sexualité), la politique engagée et les débats houleux sont réservés aux adultes dans les modèles concernés. Un traitement éducatif non explicite peut avoir une autre classification après validation.",
+    "Une plage critique doit afficher son avertissement même si aucun autre sujet sensible n’est présent.",
+    "La sélection effective des textes et l’intensité réelle doivent être revues avant annonce ; les contenus peuvent imposer une classification plus restrictive.",
+    "L’accès à une discussion sensible est volontaire ; les voies de circulation et les sorties ne sont jamais bloquées."
+  ]
+}

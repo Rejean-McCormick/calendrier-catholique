@@ -1,0 +1,2 @@
+# Frontière sémantique
+Ce Kristal possède ses repères, thèmes et propositions de rapprochements. Il ne possède ni le texte des œuvres, ni les identifiants canoniques des auteurs et passages, ni le calendrier d’occurrences effectives, ni la doctrine. Le corpus cible n'est pas fourni sous une identité d'état et un engagement logique connus ; aucune dépendance externe épinglée n'est donc inventée. L'état local est déclaré dans kristal.workspace.json.

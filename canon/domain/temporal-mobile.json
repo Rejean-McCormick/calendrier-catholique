@@ -1,0 +1,3921 @@
+{
+  "kind": "temporal_mobile_et_cycles_dominicaux",
+  "version": "1.0",
+  "locale": "fr-CA",
+  "perimetre": "rite romain, repères non datés ; priorité et occurrences résolues à l’extérieur",
+  "cycles": [
+    "A",
+    "B",
+    "C"
+  ],
+  "records": [
+    {
+      "id": "TEMP-NOEL-FAMILLE",
+      "libelle": "Sainte Famille",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-NOEL-FAMILLE",
+          "reference_evangelique": "Lc 2,22-40",
+          "theme": {
+            "id": "TH-B-NOEL-FAMILLE",
+            "libelle": "Famille, transmission et accueil",
+            "mots_cles_recherche": [
+              "Famille",
+              "transmission",
+              "accueil"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-NOEL-FAMILLE",
+          "reference_evangelique": "Lc 2,41-52",
+          "theme": {
+            "id": "TH-C-NOEL-FAMILLE",
+            "libelle": "Famille, autonomie et dialogue intergénérationnel",
+            "mots_cles_recherche": [
+              "Famille",
+              "autonomie",
+              "dialogue intergénérationnel"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-NOEL-FAMILLE",
+          "reference_evangelique": "Mt 2,13-15.19-23",
+          "theme": {
+            "id": "TH-A-NOEL-FAMILLE",
+            "libelle": "Exil, protection et famille",
+            "mots_cles_recherche": [
+              "Exil",
+              "protection",
+              "famille"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-NOEL-EPIPHANIE",
+      "libelle": "Épiphanie",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-NOEL-EPIPHANIE",
+          "reference_evangelique": "Mt 2,1-12",
+          "theme": {
+            "id": "TH-B-NOEL-EPIPHANIE",
+            "libelle": "Altérité, recherche et rencontre des cultures",
+            "mots_cles_recherche": [
+              "Altérité",
+              "recherche",
+              "rencontre des cultures"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-NOEL-EPIPHANIE",
+          "reference_evangelique": "Mt 2,1-12",
+          "theme": {
+            "id": "TH-A-NOEL-EPIPHANIE",
+            "libelle": "Altérité, recherche et rencontre des cultures",
+            "mots_cles_recherche": [
+              "Altérité",
+              "recherche",
+              "rencontre des cultures"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-NOEL-EPIPHANIE",
+          "reference_evangelique": "Mt 2,1-12",
+          "theme": {
+            "id": "TH-C-NOEL-EPIPHANIE",
+            "libelle": "Altérité, recherche et rencontre des cultures",
+            "mots_cles_recherche": [
+              "Altérité",
+              "recherche",
+              "rencontre des cultures"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      },
+      "note": "Célébration mobile dans le calendrier canadien ; selon le calendrier propre ailleurs."
+    },
+    {
+      "id": "TEMP-NOEL-BAPTEME",
+      "libelle": "Baptême du Seigneur",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-NOEL-BAPTEME",
+          "reference_evangelique": "Mc 1,7-11",
+          "theme": {
+            "id": "TH-B-NOEL-BAPTEME",
+            "libelle": "Identité, dignité et vocation",
+            "mots_cles_recherche": [
+              "Identité",
+              "dignité",
+              "vocation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-NOEL-BAPTEME",
+          "reference_evangelique": "Mt 3,13-17",
+          "theme": {
+            "id": "TH-A-NOEL-BAPTEME",
+            "libelle": "Identité, humilité et reconnaissance",
+            "mots_cles_recherche": [
+              "Identité",
+              "humilité",
+              "reconnaissance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-NOEL-BAPTEME",
+          "reference_evangelique": "Lc 3,15-16.21-22",
+          "theme": {
+            "id": "TH-C-NOEL-BAPTEME",
+            "libelle": "Attente, identité et vocation",
+            "mots_cles_recherche": [
+              "Attente",
+              "identité",
+              "vocation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-02",
+      "libelle": "2e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-02",
+          "reference_evangelique": "Jn 1,35-42",
+          "theme": {
+            "id": "TH-B-TO-02",
+            "libelle": "Écoute, appel et transmission",
+            "mots_cles_recherche": [
+              "Écoute",
+              "appel",
+              "transmission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-02",
+          "reference_evangelique": "Jn 1,29-34",
+          "theme": {
+            "id": "TH-A-TO-02",
+            "libelle": "Témoignage et reconnaissance",
+            "mots_cles_recherche": [
+              "Témoignage",
+              "reconnaissance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-02",
+          "reference_evangelique": "Jn 2,1-12",
+          "theme": {
+            "id": "TH-C-TO-02",
+            "libelle": "Fête, solidarité et initiative des femmes",
+            "mots_cles_recherche": [
+              "Fête",
+              "solidarité",
+              "initiative des femmes"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-03",
+      "libelle": "3e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-03",
+          "reference_evangelique": "Mc 1,14-20",
+          "theme": {
+            "id": "TH-B-TO-03",
+            "libelle": "Parole, conversion et engagement",
+            "mots_cles_recherche": [
+              "Parole",
+              "conversion",
+              "engagement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-03",
+          "reference_evangelique": "Mt 4,12-23",
+          "theme": {
+            "id": "TH-A-TO-03",
+            "libelle": "Appel, changement de vie et action collective",
+            "mots_cles_recherche": [
+              "Appel",
+              "changement de vie",
+              "action collective"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-03",
+          "reference_evangelique": "Lc 1,1-4; 4,14-21",
+          "theme": {
+            "id": "TH-C-TO-03",
+            "libelle": "Écriture, transmission et libération",
+            "mots_cles_recherche": [
+              "Écriture",
+              "transmission",
+              "libération"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-04",
+      "libelle": "4e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-04",
+          "reference_evangelique": "Mc 1,21-28",
+          "theme": {
+            "id": "TH-B-TO-04",
+            "libelle": "Autorité, vérité et libération",
+            "mots_cles_recherche": [
+              "Autorité",
+              "vérité",
+              "libération"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-04",
+          "reference_evangelique": "Mt 5,1-12a",
+          "theme": {
+            "id": "TH-A-TO-04",
+            "libelle": "Bonheur, justice et vulnérabilité",
+            "mots_cles_recherche": [
+              "Bonheur",
+              "justice",
+              "vulnérabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-04",
+          "reference_evangelique": "Lc 4,21-30",
+          "theme": {
+            "id": "TH-C-TO-04",
+            "libelle": "Rejet de l’altérité et liberté prophétique",
+            "mots_cles_recherche": [
+              "Rejet de l’altérité",
+              "liberté prophétique"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-05",
+      "libelle": "5e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-05",
+          "reference_evangelique": "Mc 1,29-39",
+          "theme": {
+            "id": "TH-B-TO-05",
+            "libelle": "Soin, solitude et disponibilité",
+            "mots_cles_recherche": [
+              "Soin",
+              "solitude",
+              "disponibilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-05",
+          "reference_evangelique": "Mt 5,13-16",
+          "theme": {
+            "id": "TH-A-TO-05",
+            "libelle": "Exemplarité et responsabilité publique",
+            "mots_cles_recherche": [
+              "Exemplarité",
+              "responsabilité publique"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-05",
+          "reference_evangelique": "Lc 5,1-11",
+          "theme": {
+            "id": "TH-C-TO-05",
+            "libelle": "Confiance, vocation et travail",
+            "mots_cles_recherche": [
+              "Confiance",
+              "vocation",
+              "travail"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CAR-01",
+      "libelle": "1er dimanche de Carême",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CAR-01",
+          "reference_evangelique": "Mc 1,12-15",
+          "theme": {
+            "id": "TH-B-CAR-01",
+            "libelle": "Épreuve, tentation et liberté",
+            "mots_cles_recherche": [
+              "Épreuve",
+              "tentation",
+              "liberté"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CAR-01",
+          "reference_evangelique": "Mt 4,1-11",
+          "theme": {
+            "id": "TH-A-CAR-01",
+            "libelle": "Tentation, pouvoir et liberté",
+            "mots_cles_recherche": [
+              "Tentation",
+              "pouvoir",
+              "liberté"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CAR-01",
+          "reference_evangelique": "Lc 4,1-13",
+          "theme": {
+            "id": "TH-C-CAR-01",
+            "libelle": "Pouvoir, désir et discernement",
+            "mots_cles_recherche": [
+              "Pouvoir",
+              "désir",
+              "discernement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CAR-02",
+      "libelle": "2e dimanche de Carême",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CAR-02",
+          "reference_evangelique": "Mc 9,2-10",
+          "theme": {
+            "id": "TH-B-CAR-02",
+            "libelle": "Transformation du regard et écoute",
+            "mots_cles_recherche": [
+              "Transformation du regard",
+              "écoute"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CAR-02",
+          "reference_evangelique": "Mt 17,1-9",
+          "theme": {
+            "id": "TH-A-CAR-02",
+            "libelle": "Écoute et transformation du regard",
+            "mots_cles_recherche": [
+              "Écoute",
+              "transformation du regard"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CAR-02",
+          "reference_evangelique": "Lc 9,28b-36",
+          "theme": {
+            "id": "TH-C-CAR-02",
+            "libelle": "Prière et transformation du regard",
+            "mots_cles_recherche": [
+              "Prière",
+              "transformation du regard"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CAR-03",
+      "libelle": "3e dimanche de Carême",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CAR-03",
+          "reference_evangelique": "Jn 2,13-25",
+          "theme": {
+            "id": "TH-B-CAR-03",
+            "libelle": "Sacré, commerce et limites institutionnelles",
+            "mots_cles_recherche": [
+              "Sacré",
+              "commerce",
+              "limites institutionnelles"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CAR-03",
+          "reference_evangelique": "Jn 4,5-42",
+          "theme": {
+            "id": "TH-A-CAR-03",
+            "libelle": "Dialogue, eau et frontières sociales",
+            "mots_cles_recherche": [
+              "Dialogue",
+              "eau",
+              "frontières sociales"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CAR-03",
+          "reference_evangelique": "Lc 13,1-9",
+          "theme": {
+            "id": "TH-C-CAR-03",
+            "libelle": "Responsabilité, patience et changement",
+            "mots_cles_recherche": [
+              "Responsabilité",
+              "patience",
+              "changement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CAR-04",
+      "libelle": "4e dimanche de Carême",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CAR-04",
+          "reference_evangelique": "Jn 3,14-21",
+          "theme": {
+            "id": "TH-B-CAR-04",
+            "libelle": "Vérité, lumière et responsabilité",
+            "mots_cles_recherche": [
+              "Vérité",
+              "lumière",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CAR-04",
+          "reference_evangelique": "Jn 9,1-41",
+          "theme": {
+            "id": "TH-A-CAR-04",
+            "libelle": "Handicap, jugement et connaissance",
+            "mots_cles_recherche": [
+              "Handicap",
+              "jugement",
+              "connaissance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CAR-04",
+          "reference_evangelique": "Lc 15,1-3.11-32",
+          "theme": {
+            "id": "TH-C-CAR-04",
+            "libelle": "Pardon, jalousie et réconciliation",
+            "mots_cles_recherche": [
+              "Pardon",
+              "jalousie",
+              "réconciliation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CAR-05",
+      "libelle": "5e dimanche de Carême",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CAR-05",
+          "reference_evangelique": "Jn 12,20-33",
+          "theme": {
+            "id": "TH-B-CAR-05",
+            "libelle": "Don de soi, fécondité et mortalité",
+            "mots_cles_recherche": [
+              "Don de soi",
+              "fécondité",
+              "mortalité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CAR-05",
+          "reference_evangelique": "Jn 11,1-45",
+          "theme": {
+            "id": "TH-A-CAR-05",
+            "libelle": "Deuil, amitié et espérance",
+            "mots_cles_recherche": [
+              "Deuil",
+              "amitié",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CAR-05",
+          "reference_evangelique": "Jn 8,1-11",
+          "theme": {
+            "id": "TH-C-CAR-05",
+            "libelle": "Justice, accusation et miséricorde",
+            "mots_cles_recherche": [
+              "Justice",
+              "accusation",
+              "miséricorde"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CAR-RAMEAUX",
+      "libelle": "Rameaux et Passion",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CAR-RAMEAUX",
+          "reference_evangelique": "Mc 14,1–15,47",
+          "theme": {
+            "id": "TH-B-CAR-RAMEAUX",
+            "libelle": "Pouvoir, injustice et fidélité",
+            "mots_cles_recherche": [
+              "Pouvoir",
+              "injustice",
+              "fidélité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CAR-RAMEAUX",
+          "reference_evangelique": "Mt 26,14–27,66",
+          "theme": {
+            "id": "TH-A-CAR-RAMEAUX",
+            "libelle": "Pouvoir, abandon et fidélité",
+            "mots_cles_recherche": [
+              "Pouvoir",
+              "abandon",
+              "fidélité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CAR-RAMEAUX",
+          "reference_evangelique": "Lc 22,14–23,56",
+          "theme": {
+            "id": "TH-C-CAR-RAMEAUX",
+            "libelle": "Justice, violence et pardon",
+            "mots_cles_recherche": [
+              "Justice",
+              "violence",
+              "pardon"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-01",
+      "libelle": "Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-01",
+          "reference_evangelique": "Jn 20,1-9",
+          "theme": {
+            "id": "TH-B-PAQ-01",
+            "libelle": "Résurrection, espérance et renouvellement",
+            "mots_cles_recherche": [
+              "Résurrection",
+              "espérance",
+              "renouvellement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-01",
+          "reference_evangelique": "Jn 20,1-9",
+          "theme": {
+            "id": "TH-A-PAQ-01",
+            "libelle": "Résurrection, espérance et renouvellement",
+            "mots_cles_recherche": [
+              "Résurrection",
+              "espérance",
+              "renouvellement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-01",
+          "reference_evangelique": "Jn 20,1-9",
+          "theme": {
+            "id": "TH-C-PAQ-01",
+            "libelle": "Résurrection, espérance et renouvellement",
+            "mots_cles_recherche": [
+              "Résurrection",
+              "espérance",
+              "renouvellement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-02",
+      "libelle": "2e dimanche de Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-02",
+          "reference_evangelique": "Jn 20,19-31",
+          "theme": {
+            "id": "TH-B-PAQ-02",
+            "libelle": "Doute, confiance et miséricorde",
+            "mots_cles_recherche": [
+              "Doute",
+              "confiance",
+              "miséricorde"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-02",
+          "reference_evangelique": "Jn 20,19-31",
+          "theme": {
+            "id": "TH-A-PAQ-02",
+            "libelle": "Doute, confiance et miséricorde",
+            "mots_cles_recherche": [
+              "Doute",
+              "confiance",
+              "miséricorde"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-02",
+          "reference_evangelique": "Jn 20,19-31",
+          "theme": {
+            "id": "TH-C-PAQ-02",
+            "libelle": "Doute, confiance et miséricorde",
+            "mots_cles_recherche": [
+              "Doute",
+              "confiance",
+              "miséricorde"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-03",
+      "libelle": "3e dimanche de Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-03",
+          "reference_evangelique": "Lc 24,35-48",
+          "theme": {
+            "id": "TH-B-PAQ-03",
+            "libelle": "Témoignage, mémoire et compréhension",
+            "mots_cles_recherche": [
+              "Témoignage",
+              "mémoire",
+              "compréhension"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-03",
+          "reference_evangelique": "Lc 24,13-35",
+          "theme": {
+            "id": "TH-A-PAQ-03",
+            "libelle": "Écoute, cheminement et reconnaissance",
+            "mots_cles_recherche": [
+              "Écoute",
+              "cheminement",
+              "reconnaissance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-03",
+          "reference_evangelique": "Jn 21,1-19",
+          "theme": {
+            "id": "TH-C-PAQ-03",
+            "libelle": "Pardon, travail et responsabilité",
+            "mots_cles_recherche": [
+              "Pardon",
+              "travail",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-04",
+      "libelle": "4e dimanche de Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-04",
+          "reference_evangelique": "Jn 10,11-18",
+          "theme": {
+            "id": "TH-B-PAQ-04",
+            "libelle": "Responsabilité, protection et leadership",
+            "mots_cles_recherche": [
+              "Responsabilité",
+              "protection",
+              "leadership"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-04",
+          "reference_evangelique": "Jn 10,1-10",
+          "theme": {
+            "id": "TH-A-PAQ-04",
+            "libelle": "Protection, confiance et liberté",
+            "mots_cles_recherche": [
+              "Protection",
+              "confiance",
+              "liberté"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-04",
+          "reference_evangelique": "Jn 10,27-30",
+          "theme": {
+            "id": "TH-C-PAQ-04",
+            "libelle": "Appartenance, écoute et sécurité",
+            "mots_cles_recherche": [
+              "Appartenance",
+              "écoute",
+              "sécurité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-05",
+      "libelle": "5e dimanche de Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-05",
+          "reference_evangelique": "Jn 15,1-8",
+          "theme": {
+            "id": "TH-B-PAQ-05",
+            "libelle": "Interdépendance et croissance",
+            "mots_cles_recherche": [
+              "Interdépendance",
+              "croissance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-05",
+          "reference_evangelique": "Jn 14,1-12",
+          "theme": {
+            "id": "TH-A-PAQ-05",
+            "libelle": "Confiance, pluralité et cheminement",
+            "mots_cles_recherche": [
+              "Confiance",
+              "pluralité",
+              "cheminement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-05",
+          "reference_evangelique": "Jn 13,31-33a.34-35",
+          "theme": {
+            "id": "TH-C-PAQ-05",
+            "libelle": "Amour et identité communautaire",
+            "mots_cles_recherche": [
+              "Amour",
+              "identité communautaire"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-06",
+      "libelle": "6e dimanche de Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-06",
+          "reference_evangelique": "Jn 15,9-17",
+          "theme": {
+            "id": "TH-B-PAQ-06",
+            "libelle": "Amitié, amour et liberté",
+            "mots_cles_recherche": [
+              "Amitié",
+              "amour",
+              "liberté"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-06",
+          "reference_evangelique": "Jn 14,15-21",
+          "theme": {
+            "id": "TH-A-PAQ-06",
+            "libelle": "Fidélité, présence et responsabilité",
+            "mots_cles_recherche": [
+              "Fidélité",
+              "présence",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-06",
+          "reference_evangelique": "Jn 14,23-29",
+          "theme": {
+            "id": "TH-C-PAQ-06",
+            "libelle": "Paix, mémoire et transmission",
+            "mots_cles_recherche": [
+              "Paix",
+              "mémoire",
+              "transmission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-PAQ-ASCENSION",
+      "libelle": "Ascension du Seigneur",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-ASCENSION",
+          "reference_evangelique": "Mc 16,15-20",
+          "theme": {
+            "id": "TH-B-PAQ-ASCENSION",
+            "libelle": "Mission, communication et autonomie",
+            "mots_cles_recherche": [
+              "Mission",
+              "communication",
+              "autonomie"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-ASCENSION",
+          "reference_evangelique": "Mt 28,16-20",
+          "theme": {
+            "id": "TH-A-PAQ-ASCENSION",
+            "libelle": "Mission, transmission et autonomie",
+            "mots_cles_recherche": [
+              "Mission",
+              "transmission",
+              "autonomie"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-ASCENSION",
+          "reference_evangelique": "Lc 24,46-53",
+          "theme": {
+            "id": "TH-C-PAQ-ASCENSION",
+            "libelle": "Témoignage, mission et joie",
+            "mots_cles_recherche": [
+              "Témoignage",
+              "mission",
+              "joie"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      },
+      "note": "Jour de célébration selon le calendrier propre et les règles de transfert."
+    },
+    {
+      "id": "TEMP-PAQ-PENTECOTE",
+      "libelle": "Pentecôte",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-PAQ-PENTECOTE",
+          "reference_evangelique": "Jn 20,19-23; Jn 15,26-27;16,12-15",
+          "theme": {
+            "id": "TH-B-PAQ-PENTECOTE",
+            "libelle": "Pluralité des langues, discernement et unité",
+            "mots_cles_recherche": [
+              "Pluralité des langues",
+              "discernement",
+              "unité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-PAQ-PENTECOTE",
+          "reference_evangelique": "Jn 20,19-23",
+          "theme": {
+            "id": "TH-A-PAQ-PENTECOTE",
+            "libelle": "Pluralité des langues, pardon et mission",
+            "mots_cles_recherche": [
+              "Pluralité des langues",
+              "pardon",
+              "mission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-PENTECOTE",
+          "reference_evangelique": "Jn 14,15-16.23b-26",
+          "theme": {
+            "id": "TH-C-PAQ-PENTECOTE",
+            "libelle": "Mémoire, discernement et transmission",
+            "mots_cles_recherche": [
+              "Mémoire",
+              "discernement",
+              "transmission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TRINITE",
+      "libelle": "Sainte Trinité",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TRINITE",
+          "reference_evangelique": "Mt 28,16-20",
+          "theme": {
+            "id": "TH-B-TRINITE",
+            "libelle": "Relation, unité et diversité",
+            "mots_cles_recherche": [
+              "Relation",
+              "unité",
+              "diversité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TRINITE",
+          "reference_evangelique": "Jn 3,16-18",
+          "theme": {
+            "id": "TH-A-TRINITE",
+            "libelle": "Amour, liberté et relation",
+            "mots_cles_recherche": [
+              "Amour",
+              "liberté",
+              "relation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TRINITE",
+          "reference_evangelique": "Jn 16,12-15",
+          "theme": {
+            "id": "TH-C-TRINITE",
+            "libelle": "Vérité, relation et transmission",
+            "mots_cles_recherche": [
+              "Vérité",
+              "relation",
+              "transmission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CORPS-SANG",
+      "libelle": "Saint-Sacrement",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CORPS-SANG",
+          "reference_evangelique": "Mc 14,12-16.22-26",
+          "theme": {
+            "id": "TH-B-CORPS-SANG",
+            "libelle": "Alliance, repas et partage",
+            "mots_cles_recherche": [
+              "Alliance",
+              "repas",
+              "partage"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CORPS-SANG",
+          "reference_evangelique": "Jn 6,51-59",
+          "theme": {
+            "id": "TH-A-CORPS-SANG",
+            "libelle": "Nourriture, don et communion",
+            "mots_cles_recherche": [
+              "Nourriture",
+              "don",
+              "communion"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CORPS-SANG",
+          "reference_evangelique": "Lc 9,11b-17",
+          "theme": {
+            "id": "TH-C-CORPS-SANG",
+            "libelle": "Faim, hospitalité et partage",
+            "mots_cles_recherche": [
+              "Faim",
+              "hospitalité",
+              "partage"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      },
+      "note": "Jour de célébration selon le calendrier propre et les règles de transfert."
+    },
+    {
+      "id": "TEMP-TO-10",
+      "libelle": "10e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-10",
+          "reference_evangelique": "Mc 3,20-35",
+          "theme": {
+            "id": "TH-B-TO-10",
+            "libelle": "Appartenance, divisions et famille spirituelle",
+            "mots_cles_recherche": [
+              "Appartenance",
+              "divisions",
+              "famille spirituelle"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-10",
+          "reference_evangelique": "Mt 9,9-13",
+          "theme": {
+            "id": "TH-A-TO-10",
+            "libelle": "Miséricorde et inclusion",
+            "mots_cles_recherche": [
+              "Miséricorde",
+              "inclusion"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-10",
+          "reference_evangelique": "Lc 7,11-17",
+          "theme": {
+            "id": "TH-C-TO-10",
+            "libelle": "Deuil et compassion",
+            "mots_cles_recherche": [
+              "Deuil",
+              "compassion"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-11",
+      "libelle": "11e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-11",
+          "reference_evangelique": "Mc 4,26-34",
+          "theme": {
+            "id": "TH-B-TO-11",
+            "libelle": "Patience, croissance et petites initiatives",
+            "mots_cles_recherche": [
+              "Patience",
+              "croissance",
+              "petites initiatives"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-11",
+          "reference_evangelique": "Mt 9,36–10,8",
+          "theme": {
+            "id": "TH-A-TO-11",
+            "libelle": "Compassion et responsabilité communautaire",
+            "mots_cles_recherche": [
+              "Compassion",
+              "responsabilité communautaire"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-11",
+          "reference_evangelique": "Lc 7,36–8,3",
+          "theme": {
+            "id": "TH-C-TO-11",
+            "libelle": "Pardon, préjugés et participation des femmes",
+            "mots_cles_recherche": [
+              "Pardon",
+              "préjugés",
+              "participation des femmes"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-12",
+      "libelle": "12e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-12",
+          "reference_evangelique": "Mc 4,35-41",
+          "theme": {
+            "id": "TH-B-TO-12",
+            "libelle": "Peur, confiance et crises collectives",
+            "mots_cles_recherche": [
+              "Peur",
+              "confiance",
+              "crises collectives"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-12",
+          "reference_evangelique": "Mt 10,26-33",
+          "theme": {
+            "id": "TH-A-TO-12",
+            "libelle": "Courage, vérité et liberté de parole",
+            "mots_cles_recherche": [
+              "Courage",
+              "vérité",
+              "liberté de parole"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-12",
+          "reference_evangelique": "Lc 9,18-24",
+          "theme": {
+            "id": "TH-C-TO-12",
+            "libelle": "Identité et fidélité aux convictions",
+            "mots_cles_recherche": [
+              "Identité",
+              "fidélité aux convictions"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-13",
+      "libelle": "13e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-13",
+          "reference_evangelique": "Mc 5,21-43",
+          "theme": {
+            "id": "TH-B-TO-13",
+            "libelle": "Maladie, exclusion et restauration",
+            "mots_cles_recherche": [
+              "Maladie",
+              "exclusion",
+              "restauration"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-13",
+          "reference_evangelique": "Mt 10,37-42",
+          "theme": {
+            "id": "TH-A-TO-13",
+            "libelle": "Hospitalité et engagement",
+            "mots_cles_recherche": [
+              "Hospitalité",
+              "engagement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-13",
+          "reference_evangelique": "Lc 9,51-62",
+          "theme": {
+            "id": "TH-C-TO-13",
+            "libelle": "Liberté et coût de l’engagement",
+            "mots_cles_recherche": [
+              "Liberté",
+              "coût de l’engagement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-14",
+      "libelle": "14e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-14",
+          "reference_evangelique": "Mc 6,1-6",
+          "theme": {
+            "id": "TH-B-TO-14",
+            "libelle": "Préjugés, reconnaissance et proximité",
+            "mots_cles_recherche": [
+              "Préjugés",
+              "reconnaissance",
+              "proximité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-14",
+          "reference_evangelique": "Mt 11,25-30",
+          "theme": {
+            "id": "TH-A-TO-14",
+            "libelle": "Humilité, repos et charge mentale",
+            "mots_cles_recherche": [
+              "Humilité",
+              "repos",
+              "charge mentale"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-14",
+          "reference_evangelique": "Lc 10,1-12.17-20",
+          "theme": {
+            "id": "TH-C-TO-14",
+            "libelle": "Coopération, mission et hospitalité",
+            "mots_cles_recherche": [
+              "Coopération",
+              "mission",
+              "hospitalité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-15",
+      "libelle": "15e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-15",
+          "reference_evangelique": "Mc 6,7-13",
+          "theme": {
+            "id": "TH-B-TO-15",
+            "libelle": "Mission, hospitalité et sobriété",
+            "mots_cles_recherche": [
+              "Mission",
+              "hospitalité",
+              "sobriété"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-15",
+          "reference_evangelique": "Mt 13,1-23",
+          "theme": {
+            "id": "TH-A-TO-15",
+            "libelle": "Éducation et conditions de transmission",
+            "mots_cles_recherche": [
+              "Éducation",
+              "conditions de transmission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-15",
+          "reference_evangelique": "Lc 10,25-37",
+          "theme": {
+            "id": "TH-C-TO-15",
+            "libelle": "Solidarité au-delà des appartenances",
+            "mots_cles_recherche": [
+              "Solidarité au-delà des appartenances"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-16",
+      "libelle": "16e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-16",
+          "reference_evangelique": "Mc 6,30-34",
+          "theme": {
+            "id": "TH-B-TO-16",
+            "libelle": "Repos, compassion et conduite des communautés",
+            "mots_cles_recherche": [
+              "Repos",
+              "compassion",
+              "conduite des communautés"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-16",
+          "reference_evangelique": "Mt 13,24-43",
+          "theme": {
+            "id": "TH-A-TO-16",
+            "libelle": "Patience, coexistence et jugement",
+            "mots_cles_recherche": [
+              "Patience",
+              "coexistence",
+              "jugement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-16",
+          "reference_evangelique": "Lc 10,38-42",
+          "theme": {
+            "id": "TH-C-TO-16",
+            "libelle": "Écoute, travail domestique et place des femmes",
+            "mots_cles_recherche": [
+              "Écoute",
+              "travail domestique",
+              "place des femmes"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-17",
+      "libelle": "17e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-17",
+          "reference_evangelique": "Jn 6,1-15",
+          "theme": {
+            "id": "TH-B-TO-17",
+            "libelle": "Nourriture, abondance et distribution",
+            "mots_cles_recherche": [
+              "Nourriture",
+              "abondance",
+              "distribution"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-17",
+          "reference_evangelique": "Mt 13,44-52",
+          "theme": {
+            "id": "TH-A-TO-17",
+            "libelle": "Valeurs, choix et discernement",
+            "mots_cles_recherche": [
+              "Valeurs",
+              "choix",
+              "discernement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-17",
+          "reference_evangelique": "Lc 11,1-13",
+          "theme": {
+            "id": "TH-C-TO-17",
+            "libelle": "Prière, demande et persévérance",
+            "mots_cles_recherche": [
+              "Prière",
+              "demande",
+              "persévérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-18",
+      "libelle": "18e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-18",
+          "reference_evangelique": "Jn 6,24-35",
+          "theme": {
+            "id": "TH-B-TO-18",
+            "libelle": "Besoins matériels et faim spirituelle",
+            "mots_cles_recherche": [
+              "Besoins matériels",
+              "faim spirituelle"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-18",
+          "reference_evangelique": "Mt 14,13-21",
+          "theme": {
+            "id": "TH-A-TO-18",
+            "libelle": "Faim et partage des ressources",
+            "mots_cles_recherche": [
+              "Faim",
+              "partage des ressources"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-18",
+          "reference_evangelique": "Lc 12,13-21",
+          "theme": {
+            "id": "TH-C-TO-18",
+            "libelle": "Accumulation et sens de la richesse",
+            "mots_cles_recherche": [
+              "Accumulation",
+              "sens de la richesse"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-19",
+      "libelle": "19e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-19",
+          "reference_evangelique": "Jn 6,41-51",
+          "theme": {
+            "id": "TH-B-TO-19",
+            "libelle": "Épuisement, nourriture et espérance",
+            "mots_cles_recherche": [
+              "Épuisement",
+              "nourriture",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-19",
+          "reference_evangelique": "Mt 14,22-33",
+          "theme": {
+            "id": "TH-A-TO-19",
+            "libelle": "Peur, confiance et secours",
+            "mots_cles_recherche": [
+              "Peur",
+              "confiance",
+              "secours"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-19",
+          "reference_evangelique": "Lc 12,32-48",
+          "theme": {
+            "id": "TH-C-TO-19",
+            "libelle": "Vigilance et responsabilité du pouvoir",
+            "mots_cles_recherche": [
+              "Vigilance",
+              "responsabilité du pouvoir"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-21",
+      "libelle": "21e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-21",
+          "reference_evangelique": "Jn 6,60-69",
+          "theme": {
+            "id": "TH-B-TO-21",
+            "libelle": "Liberté d'adhésion et fidélité",
+            "mots_cles_recherche": [
+              "Liberté d'adhésion",
+              "fidélité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-21",
+          "reference_evangelique": "Mt 16,13-20",
+          "theme": {
+            "id": "TH-A-TO-21",
+            "libelle": "Identité et autorité",
+            "mots_cles_recherche": [
+              "Identité",
+              "autorité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-21",
+          "reference_evangelique": "Lc 13,22-30",
+          "theme": {
+            "id": "TH-C-TO-21",
+            "libelle": "Appartenance et ouverture",
+            "mots_cles_recherche": [
+              "Appartenance",
+              "ouverture"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-22",
+      "libelle": "22e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-22",
+          "reference_evangelique": "Mc 7,1-8.14-15.21-23",
+          "theme": {
+            "id": "TH-B-TO-22",
+            "libelle": "Tradition, règle et conscience",
+            "mots_cles_recherche": [
+              "Tradition",
+              "règle",
+              "conscience"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-22",
+          "reference_evangelique": "Mt 16,21-27",
+          "theme": {
+            "id": "TH-A-TO-22",
+            "libelle": "Engagement et renoncement",
+            "mots_cles_recherche": [
+              "Engagement",
+              "renoncement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-22",
+          "reference_evangelique": "Lc 14,1.7-14",
+          "theme": {
+            "id": "TH-C-TO-22",
+            "libelle": "Prestige, hospitalité et inclusion",
+            "mots_cles_recherche": [
+              "Prestige",
+              "hospitalité",
+              "inclusion"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-23",
+      "libelle": "23e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-23",
+          "reference_evangelique": "Mc 7,31-37",
+          "theme": {
+            "id": "TH-B-TO-23",
+            "libelle": "Accessibilité, écoute et parole",
+            "mots_cles_recherche": [
+              "Accessibilité",
+              "écoute",
+              "parole"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-23",
+          "reference_evangelique": "Mt 18,15-20",
+          "theme": {
+            "id": "TH-A-TO-23",
+            "libelle": "Correction fraternelle et médiation",
+            "mots_cles_recherche": [
+              "Correction fraternelle",
+              "médiation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-23",
+          "reference_evangelique": "Lc 14,25-33",
+          "theme": {
+            "id": "TH-C-TO-23",
+            "libelle": "Choix de vie et prévoyance",
+            "mots_cles_recherche": [
+              "Choix de vie",
+              "prévoyance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-24",
+      "libelle": "24e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-24",
+          "reference_evangelique": "Mc 8,27-35",
+          "theme": {
+            "id": "TH-B-TO-24",
+            "libelle": "Identité, conviction et coût de l'engagement",
+            "mots_cles_recherche": [
+              "Identité",
+              "conviction",
+              "coût de l'engagement"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-24",
+          "reference_evangelique": "Mt 18,21-35",
+          "theme": {
+            "id": "TH-A-TO-24",
+            "libelle": "Pardon et dette",
+            "mots_cles_recherche": [
+              "Pardon",
+              "dette"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-24",
+          "reference_evangelique": "Lc 15,1-32",
+          "theme": {
+            "id": "TH-C-TO-24",
+            "libelle": "Réconciliation, jalousie et retour",
+            "mots_cles_recherche": [
+              "Réconciliation",
+              "jalousie",
+              "retour"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-25",
+      "libelle": "25e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-25",
+          "reference_evangelique": "Mc 9,30-37",
+          "theme": {
+            "id": "TH-B-TO-25",
+            "libelle": "Ambition, service et place des enfants",
+            "mots_cles_recherche": [
+              "Ambition",
+              "service",
+              "place des enfants"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-25",
+          "reference_evangelique": "Mt 20,1-16",
+          "theme": {
+            "id": "TH-A-TO-25",
+            "libelle": "Justice salariale et générosité",
+            "mots_cles_recherche": [
+              "Justice salariale",
+              "générosité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-25",
+          "reference_evangelique": "Lc 16,1-13",
+          "theme": {
+            "id": "TH-C-TO-25",
+            "libelle": "Éthique de la gestion et loyauté",
+            "mots_cles_recherche": [
+              "Éthique de la gestion",
+              "loyauté"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-26",
+      "libelle": "26e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-26",
+          "reference_evangelique": "Mc 9,38-43.45.47-48",
+          "theme": {
+            "id": "TH-B-TO-26",
+            "libelle": "Tolérance, abus et responsabilité",
+            "mots_cles_recherche": [
+              "Tolérance",
+              "abus",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-26",
+          "reference_evangelique": "Mt 21,28-32",
+          "theme": {
+            "id": "TH-A-TO-26",
+            "libelle": "Responsabilité et cohérence des actes",
+            "mots_cles_recherche": [
+              "Responsabilité",
+              "cohérence des actes"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-26",
+          "reference_evangelique": "Lc 16,19-31",
+          "theme": {
+            "id": "TH-C-TO-26",
+            "libelle": "Inégalités et indifférence",
+            "mots_cles_recherche": [
+              "Inégalités",
+              "indifférence"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-27",
+      "libelle": "27e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-27",
+          "reference_evangelique": "Mc 10,2-16",
+          "theme": {
+            "id": "TH-B-TO-27",
+            "libelle": "Couple, fidélité et protection des enfants",
+            "mots_cles_recherche": [
+              "Couple",
+              "fidélité",
+              "protection des enfants"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-27",
+          "reference_evangelique": "Mt 21,33-43",
+          "theme": {
+            "id": "TH-A-TO-27",
+            "libelle": "Gestion des biens et abus de pouvoir",
+            "mots_cles_recherche": [
+              "Gestion des biens",
+              "abus de pouvoir"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-27",
+          "reference_evangelique": "Lc 17,5-10",
+          "theme": {
+            "id": "TH-C-TO-27",
+            "libelle": "Foi, humilité et devoir",
+            "mots_cles_recherche": [
+              "Foi",
+              "humilité",
+              "devoir"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-28",
+      "libelle": "28e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-28",
+          "reference_evangelique": "Mc 10,17-30",
+          "theme": {
+            "id": "TH-B-TO-28",
+            "libelle": "Richesse, liberté et choix de vie",
+            "mots_cles_recherche": [
+              "Richesse",
+              "liberté",
+              "choix de vie"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-28",
+          "reference_evangelique": "Mt 22,1-14",
+          "theme": {
+            "id": "TH-A-TO-28",
+            "libelle": "Invitation et exclusion",
+            "mots_cles_recherche": [
+              "Invitation",
+              "exclusion"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-28",
+          "reference_evangelique": "Lc 17,11-19",
+          "theme": {
+            "id": "TH-C-TO-28",
+            "libelle": "Gratitude et reconnaissance de l’étranger",
+            "mots_cles_recherche": [
+              "Gratitude",
+              "reconnaissance de l’étranger"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-29",
+      "libelle": "29e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-29",
+          "reference_evangelique": "Mc 10,35-45",
+          "theme": {
+            "id": "TH-B-TO-29",
+            "libelle": "Pouvoir, ambition et service",
+            "mots_cles_recherche": [
+              "Pouvoir",
+              "ambition",
+              "service"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-29",
+          "reference_evangelique": "Mt 22,15-21",
+          "theme": {
+            "id": "TH-A-TO-29",
+            "libelle": "Fiscalité, conscience et pouvoir politique",
+            "mots_cles_recherche": [
+              "Fiscalité",
+              "conscience",
+              "pouvoir politique"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-29",
+          "reference_evangelique": "Lc 18,1-8",
+          "theme": {
+            "id": "TH-C-TO-29",
+            "libelle": "Justice, persévérance et recours",
+            "mots_cles_recherche": [
+              "Justice",
+              "persévérance",
+              "recours"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-30",
+      "libelle": "30e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-30",
+          "reference_evangelique": "Mc 10,46-52",
+          "theme": {
+            "id": "TH-B-TO-30",
+            "libelle": "Inclusion, écoute et autonomie",
+            "mots_cles_recherche": [
+              "Inclusion",
+              "écoute",
+              "autonomie"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-30",
+          "reference_evangelique": "Mt 22,34-40",
+          "theme": {
+            "id": "TH-A-TO-30",
+            "libelle": "Amour, loi et solidarité",
+            "mots_cles_recherche": [
+              "Amour",
+              "loi",
+              "solidarité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-30",
+          "reference_evangelique": "Lc 18,9-14",
+          "theme": {
+            "id": "TH-C-TO-30",
+            "libelle": "Jugement de soi et humilité",
+            "mots_cles_recherche": [
+              "Jugement de soi",
+              "humilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-31",
+      "libelle": "31e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-31",
+          "reference_evangelique": "Mc 12,28b-34",
+          "theme": {
+            "id": "TH-B-TO-31",
+            "libelle": "Amour, loi et bien commun",
+            "mots_cles_recherche": [
+              "Amour",
+              "loi",
+              "bien commun"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-31",
+          "reference_evangelique": "Mt 23,1-12",
+          "theme": {
+            "id": "TH-A-TO-31",
+            "libelle": "Hypocrisie et autorité institutionnelle",
+            "mots_cles_recherche": [
+              "Hypocrisie",
+              "autorité institutionnelle"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-31",
+          "reference_evangelique": "Lc 19,1-10",
+          "theme": {
+            "id": "TH-C-TO-31",
+            "libelle": "Réparation, richesse et conversion",
+            "mots_cles_recherche": [
+              "Réparation",
+              "richesse",
+              "conversion"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-32",
+      "libelle": "32e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-32",
+          "reference_evangelique": "Mc 12,38-44",
+          "theme": {
+            "id": "TH-B-TO-32",
+            "libelle": "Générosité, pauvreté et abus de prestige",
+            "mots_cles_recherche": [
+              "Générosité",
+              "pauvreté",
+              "abus de prestige"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-32",
+          "reference_evangelique": "Mt 25,1-13",
+          "theme": {
+            "id": "TH-A-TO-32",
+            "libelle": "Prévoyance et vigilance",
+            "mots_cles_recherche": [
+              "Prévoyance",
+              "vigilance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-32",
+          "reference_evangelique": "Lc 20,27-38",
+          "theme": {
+            "id": "TH-C-TO-32",
+            "libelle": "Mort, résurrection et relations humaines",
+            "mots_cles_recherche": [
+              "Mort",
+              "résurrection",
+              "relations humaines"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-33",
+      "libelle": "33e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-TO-33",
+          "reference_evangelique": "Mc 13,24-32",
+          "theme": {
+            "id": "TH-B-TO-33",
+            "libelle": "Incertitude, avenir et espérance",
+            "mots_cles_recherche": [
+              "Incertitude",
+              "avenir",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-TO-33",
+          "reference_evangelique": "Mt 25,14-30",
+          "theme": {
+            "id": "TH-A-TO-33",
+            "libelle": "Responsabilité et fructification des dons",
+            "mots_cles_recherche": [
+              "Responsabilité",
+              "fructification des dons"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-33",
+          "reference_evangelique": "Lc 21,5-19",
+          "theme": {
+            "id": "TH-C-TO-33",
+            "libelle": "Crises, persévérance et espérance",
+            "mots_cles_recherche": [
+              "Crises",
+              "persévérance",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CHRIST-ROI",
+      "libelle": "Christ Roi de l'univers",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "B": {
+          "id": "B-CHRIST-ROI",
+          "reference_evangelique": "Jn 18,33b-37",
+          "theme": {
+            "id": "TH-B-CHRIST-ROI",
+            "libelle": "Vérité, souveraineté et limites du pouvoir",
+            "mots_cles_recherche": [
+              "Vérité",
+              "souveraineté",
+              "limites du pouvoir"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-CHRIST-ROI",
+          "reference_evangelique": "Mt 25,31-46",
+          "theme": {
+            "id": "TH-A-CHRIST-ROI",
+            "libelle": "Justice, service et dignité humaine",
+            "mots_cles_recherche": [
+              "Justice",
+              "service",
+              "dignité humaine"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-CHRIST-ROI",
+          "reference_evangelique": "Lc 23,35-43",
+          "theme": {
+            "id": "TH-C-CHRIST-ROI",
+            "libelle": "Pouvoir, pardon et dignité",
+            "mots_cles_recherche": [
+              "Pouvoir",
+              "pardon",
+              "dignité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-AV-01",
+      "libelle": "1er dimanche de l'Avent",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "C": {
+          "id": "C-AV-01",
+          "reference_evangelique": "Lc 21,25-28.34-36",
+          "theme": {
+            "id": "TH-C-AV-01",
+            "libelle": "Vigilance, avenir et espérance",
+            "mots_cles_recherche": [
+              "Vigilance",
+              "avenir",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-AV-01",
+          "reference_evangelique": "Mt 24,37-44",
+          "theme": {
+            "id": "TH-A-AV-01",
+            "libelle": "Vigilance et préparation",
+            "mots_cles_recherche": [
+              "Vigilance",
+              "préparation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-AV-01",
+          "reference_evangelique": "Mc 13,33-37",
+          "theme": {
+            "id": "TH-B-AV-01",
+            "libelle": "Attention et responsabilité",
+            "mots_cles_recherche": [
+              "Attention",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-AV-02",
+      "libelle": "2e dimanche de l'Avent",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "C": {
+          "id": "C-AV-02",
+          "reference_evangelique": "Lc 3,1-6",
+          "theme": {
+            "id": "TH-C-AV-02",
+            "libelle": "Préparation, justice et transformation sociale",
+            "mots_cles_recherche": [
+              "Préparation",
+              "justice",
+              "transformation sociale"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-AV-02",
+          "reference_evangelique": "Mt 3,1-12",
+          "theme": {
+            "id": "TH-A-AV-02",
+            "libelle": "Conversion, sincérité et responsabilité",
+            "mots_cles_recherche": [
+              "Conversion",
+              "sincérité",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-AV-02",
+          "reference_evangelique": "Mc 1,1-8",
+          "theme": {
+            "id": "TH-B-AV-02",
+            "libelle": "Préparation et transformation",
+            "mots_cles_recherche": [
+              "Préparation",
+              "transformation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-AV-03",
+      "libelle": "3e dimanche de l'Avent",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "C": {
+          "id": "C-AV-03",
+          "reference_evangelique": "Lc 3,10-18",
+          "theme": {
+            "id": "TH-C-AV-03",
+            "libelle": "Partage, intégrité administrative et joie",
+            "mots_cles_recherche": [
+              "Partage",
+              "intégrité administrative",
+              "joie"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-AV-03",
+          "reference_evangelique": "Mt 11,2-11",
+          "theme": {
+            "id": "TH-A-AV-03",
+            "libelle": "Doute, signes et espérance",
+            "mots_cles_recherche": [
+              "Doute",
+              "signes",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-AV-03",
+          "reference_evangelique": "Jn 1,6-8.19-28",
+          "theme": {
+            "id": "TH-B-AV-03",
+            "libelle": "Témoignage, vérité et humilité",
+            "mots_cles_recherche": [
+              "Témoignage",
+              "vérité",
+              "humilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-AV-04",
+      "libelle": "4e dimanche de l'Avent",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "C": {
+          "id": "C-AV-04",
+          "reference_evangelique": "Lc 1,39-45",
+          "theme": {
+            "id": "TH-C-AV-04",
+            "libelle": "Accueil, maternité et solidarité",
+            "mots_cles_recherche": [
+              "Accueil",
+              "maternité",
+              "solidarité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "A": {
+          "id": "A-AV-04",
+          "reference_evangelique": "Mt 1,18-24",
+          "theme": {
+            "id": "TH-A-AV-04",
+            "libelle": "Confiance, famille et responsabilité",
+            "mots_cles_recherche": [
+              "Confiance",
+              "famille",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-AV-04",
+          "reference_evangelique": "Lc 1,26-38",
+          "theme": {
+            "id": "TH-B-AV-04",
+            "libelle": "Consentement, liberté et vocation",
+            "mots_cles_recherche": [
+              "Consentement",
+              "liberté",
+              "vocation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-06",
+      "libelle": "6e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-TO-06",
+          "reference_evangelique": "Mt 5,17-37",
+          "theme": {
+            "id": "TH-A-TO-06",
+            "libelle": "Loi, conscience et intégrité",
+            "mots_cles_recherche": [
+              "Loi",
+              "conscience",
+              "intégrité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-06",
+          "reference_evangelique": "Lc 6,17.20-26",
+          "theme": {
+            "id": "TH-C-TO-06",
+            "libelle": "Pauvreté, richesse et justice",
+            "mots_cles_recherche": [
+              "Pauvreté",
+              "richesse",
+              "justice"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-TO-06",
+          "reference_evangelique": "Mc 1,40-45",
+          "theme": {
+            "id": "TH-B-TO-06",
+            "libelle": "Stigmatisation, maladie et réintégration",
+            "mots_cles_recherche": [
+              "Stigmatisation",
+              "maladie",
+              "réintégration"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-07",
+      "libelle": "7e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-TO-07",
+          "reference_evangelique": "Mt 5,38-48",
+          "theme": {
+            "id": "TH-A-TO-07",
+            "libelle": "Non-violence et amour des adversaires",
+            "mots_cles_recherche": [
+              "Non-violence",
+              "amour des adversaires"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-07",
+          "reference_evangelique": "Lc 6,27-38",
+          "theme": {
+            "id": "TH-C-TO-07",
+            "libelle": "Miséricorde et non-réciprocité",
+            "mots_cles_recherche": [
+              "Miséricorde",
+              "non-réciprocité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-TO-07",
+          "reference_evangelique": "Mc 2,1-12",
+          "theme": {
+            "id": "TH-B-TO-07",
+            "libelle": "Solidarité, obstacles et guérison",
+            "mots_cles_recherche": [
+              "Solidarité",
+              "obstacles",
+              "guérison"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-08",
+      "libelle": "8e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-TO-08",
+          "reference_evangelique": "Mt 6,24-34",
+          "theme": {
+            "id": "TH-A-TO-08",
+            "libelle": "Anxiété, argent et confiance",
+            "mots_cles_recherche": [
+              "Anxiété",
+              "argent",
+              "confiance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-08",
+          "reference_evangelique": "Lc 6,39-45",
+          "theme": {
+            "id": "TH-C-TO-08",
+            "libelle": "Lucidité, jugement et exemplarité",
+            "mots_cles_recherche": [
+              "Lucidité",
+              "jugement",
+              "exemplarité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-TO-08",
+          "reference_evangelique": "Mc 2,18-22",
+          "theme": {
+            "id": "TH-B-TO-08",
+            "libelle": "Innovation, tradition et adaptation",
+            "mots_cles_recherche": [
+              "Innovation",
+              "tradition",
+              "adaptation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-09",
+      "libelle": "9e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-TO-09",
+          "reference_evangelique": "Mt 7,21-27",
+          "theme": {
+            "id": "TH-A-TO-09",
+            "libelle": "Cohérence entre parole et actes",
+            "mots_cles_recherche": [
+              "Cohérence entre parole",
+              "actes"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-09",
+          "reference_evangelique": "Lc 7,1-10",
+          "theme": {
+            "id": "TH-C-TO-09",
+            "libelle": "Confiance au-delà des frontières",
+            "mots_cles_recherche": [
+              "Confiance au-delà des frontières"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-TO-09",
+          "reference_evangelique": "Mc 2,23–3,6",
+          "theme": {
+            "id": "TH-B-TO-09",
+            "libelle": "Repos, loi et dignité humaine",
+            "mots_cles_recherche": [
+              "Repos",
+              "loi",
+              "dignité humaine"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-TO-20",
+      "libelle": "20e dimanche du temps ordinaire",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-TO-20",
+          "reference_evangelique": "Mt 15,21-28",
+          "theme": {
+            "id": "TH-A-TO-20",
+            "libelle": "Frontières culturelles et persévérance",
+            "mots_cles_recherche": [
+              "Frontières culturelles",
+              "persévérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-TO-20",
+          "reference_evangelique": "Lc 12,49-53",
+          "theme": {
+            "id": "TH-C-TO-20",
+            "libelle": "Conflit, conviction et paix",
+            "mots_cles_recherche": [
+              "Conflit",
+              "conviction",
+              "paix"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-TO-20",
+          "reference_evangelique": "Jn 6,51-58",
+          "theme": {
+            "id": "TH-B-TO-20",
+            "libelle": "Nourriture, don et vie spirituelle",
+            "mots_cles_recherche": [
+              "Nourriture",
+              "don",
+              "vie spirituelle"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-NOEL-02",
+      "libelle": "2e dimanche après Noël",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-NOEL-02",
+          "reference_evangelique": "Jn 1,1-18",
+          "theme": {
+            "id": "TH-A-NOEL-02",
+            "libelle": "Parole, lumière et incarnation",
+            "mots_cles_recherche": [
+              "Parole",
+              "lumière",
+              "incarnation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-NOEL-02",
+          "reference_evangelique": "Jn 1,1-18",
+          "theme": {
+            "id": "TH-B-NOEL-02",
+            "libelle": "Parole, lumière et incarnation",
+            "mots_cles_recherche": [
+              "Parole",
+              "lumière",
+              "incarnation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-NOEL-02",
+          "reference_evangelique": "Jn 1,1-18",
+          "theme": {
+            "id": "TH-C-NOEL-02",
+            "libelle": "Parole, lumière et incarnation",
+            "mots_cles_recherche": [
+              "Parole",
+              "lumière",
+              "incarnation"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      },
+      "note": "Peut être supplanté dans le calendrier propre."
+    },
+    {
+      "id": "TEMP-PAQ-07",
+      "libelle": "7e dimanche de Pâques",
+      "categorie": "dossier_dominical",
+      "variantes": {
+        "A": {
+          "id": "A-PAQ-07",
+          "reference_evangelique": "Jn 17,1-11a",
+          "theme": {
+            "id": "TH-A-PAQ-07",
+            "libelle": "Unité, mission et responsabilité",
+            "mots_cles_recherche": [
+              "Unité",
+              "mission",
+              "responsabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-PAQ-07",
+          "reference_evangelique": "Jn 17,11b-19",
+          "theme": {
+            "id": "TH-B-PAQ-07",
+            "libelle": "Vérité, protection et transmission",
+            "mots_cles_recherche": [
+              "Vérité",
+              "protection",
+              "transmission"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-PAQ-07",
+          "reference_evangelique": "Jn 17,20-26",
+          "theme": {
+            "id": "TH-C-PAQ-07",
+            "libelle": "Unité et pluralité",
+            "mots_cles_recherche": [
+              "Unité",
+              "pluralité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      },
+      "note": "Peut être supplanté lorsque l’Ascension est transférée au dimanche."
+    },
+    {
+      "id": "TEMP-CENDRES",
+      "libelle": "Mercredi des Cendres",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-CENDRES",
+          "reference_evangelique": "Mt 6,1-6.16-18",
+          "theme": {
+            "id": "TH-ABC-CENDRES",
+            "libelle": "Sincérité, conversion et sobriété",
+            "mots_cles_recherche": [
+              "Sincérité",
+              "conversion",
+              "sobriété"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-CHRISM",
+      "libelle": "Messe chrismale",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-CHRISM",
+          "reference_evangelique": "Lc 4,16-21",
+          "theme": {
+            "id": "TH-ABC-CHRISM",
+            "libelle": "Mission, soin et responsabilité institutionnelle",
+            "mots_cles_recherche": [
+              "Mission",
+              "soin",
+              "responsabilité institutionnelle"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-JEUDI-SAINT",
+      "libelle": "Jeudi saint",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-JEUDI-SAINT",
+          "reference_evangelique": "Jn 13,1-15",
+          "theme": {
+            "id": "TH-ABC-JEUDI-SAINT",
+            "libelle": "Service, humilité et autorité",
+            "mots_cles_recherche": [
+              "Service",
+              "humilité",
+              "autorité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-VENDREDI-SAINT",
+      "libelle": "Vendredi saint",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-VENDREDI-SAINT",
+          "reference_evangelique": "Jn 18,1–19,42",
+          "theme": {
+            "id": "TH-ABC-VENDREDI-SAINT",
+            "libelle": "Justice, violence et vérité",
+            "mots_cles_recherche": [
+              "Justice",
+              "violence",
+              "vérité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-SAMEDI-SAINT",
+      "libelle": "Samedi saint",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-SAMEDI-SAINT",
+          "reference_evangelique": null,
+          "theme": {
+            "id": "TH-ABC-SAMEDI-SAINT",
+            "libelle": "Silence, attente et espérance",
+            "mots_cles_recherche": [
+              "Silence",
+              "attente",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-VIGILE-PASCALE",
+      "libelle": "Vigile pascale",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "A": {
+          "id": "A-VIGILE-PASCALE",
+          "reference_evangelique": "Mt 28,1-10",
+          "theme": {
+            "id": "TH-A-VIGILE-PASCALE",
+            "libelle": "Espérance, témoignage et passage",
+            "mots_cles_recherche": [
+              "Espérance",
+              "témoignage",
+              "passage"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-VIGILE-PASCALE",
+          "reference_evangelique": "Mc 16,1-8",
+          "theme": {
+            "id": "TH-B-VIGILE-PASCALE",
+            "libelle": "Silence, attente et espérance",
+            "mots_cles_recherche": [
+              "Silence",
+              "attente",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-VIGILE-PASCALE",
+          "reference_evangelique": "Lc 24,1-12",
+          "theme": {
+            "id": "TH-C-VIGILE-PASCALE",
+            "libelle": "Mémoire, témoignage et espérance",
+            "mots_cles_recherche": [
+              "Mémoire",
+              "témoignage",
+              "espérance"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-MERE-EGLISE",
+      "libelle": "Marie, Mère de l’Église",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-MERE-EGLISE",
+          "reference_evangelique": "Jn 19,25-34",
+          "theme": {
+            "id": "TH-ABC-MERE-EGLISE",
+            "libelle": "Communauté et responsabilité mutuelle",
+            "mots_cles_recherche": [
+              "Communauté",
+              "responsabilité mutuelle"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-SACRE-COEUR",
+      "libelle": "Sacré-Cœur de Jésus",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "A": {
+          "id": "A-SACRE-COEUR",
+          "reference_evangelique": "Mt 11,25-30",
+          "theme": {
+            "id": "TH-A-SACRE-COEUR",
+            "libelle": "Compassion, repos et humilité",
+            "mots_cles_recherche": [
+              "Compassion",
+              "repos",
+              "humilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "B": {
+          "id": "B-SACRE-COEUR",
+          "reference_evangelique": "Jn 19,31-37",
+          "theme": {
+            "id": "TH-B-SACRE-COEUR",
+            "libelle": "Compassion et vulnérabilité",
+            "mots_cles_recherche": [
+              "Compassion",
+              "vulnérabilité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        },
+        "C": {
+          "id": "C-SACRE-COEUR",
+          "reference_evangelique": "Lc 15,3-7",
+          "theme": {
+            "id": "TH-C-SACRE-COEUR",
+            "libelle": "Compassion et attention aux personnes perdues",
+            "mots_cles_recherche": [
+              "Compassion",
+              "attention aux personnes perdues"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-COEUR-MARIE",
+      "libelle": "Cœur immaculé de Marie",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-COEUR-MARIE",
+          "reference_evangelique": "Lc 2,41-51",
+          "theme": {
+            "id": "TH-ABC-COEUR-MARIE",
+            "libelle": "Mémoire, intériorité et famille",
+            "mots_cles_recherche": [
+              "Mémoire",
+              "intériorité",
+              "famille"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:prototype-conversation"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    },
+    {
+      "id": "TEMP-VIGILE-PENTECOTE",
+      "libelle": "Vigile de Pentecôte",
+      "categorie": "celebration_mobile",
+      "variantes": {
+        "ABC": {
+          "id": "ABC-VIGILE-PENTECOTE",
+          "reference_evangelique": "Jn 7,37-39",
+          "theme": {
+            "id": "TH-ABC-VIGILE-PENTECOTE",
+            "libelle": "Soif spirituelle, diversité et unité",
+            "mots_cles_recherche": [
+              "Soif spirituelle",
+              "diversité",
+              "unité"
+            ],
+            "statut": "proposition_editoriale_a_valider"
+          },
+          "sources": [
+            "source:lectionnaire-canada-1992"
+          ],
+          "statut": "proposition_editoriale_a_valider"
+        }
+      }
+    }
+  ],
+  "saisons": [
+    {
+      "id": "SAISON-AV",
+      "libelle": "Avent",
+      "theme": {
+        "id": "TH-SAISON-AV",
+        "libelle": "Attente, vigilance et espérance",
+        "mots_cles_recherche": [
+          "Attente",
+          "vigilance",
+          "espérance"
+        ],
+        "statut": "proposition_editoriale_a_valider"
+      },
+      "statut": "proposition_editoriale_a_valider"
+    },
+    {
+      "id": "SAISON-NOEL",
+      "libelle": "Noël",
+      "theme": {
+        "id": "TH-SAISON-NOEL",
+        "libelle": "Incarnation, naissance, hospitalité et lumière",
+        "mots_cles_recherche": [
+          "Incarnation",
+          "naissance",
+          "hospitalité",
+          "lumière"
+        ],
+        "statut": "proposition_editoriale_a_valider"
+      },
+      "statut": "proposition_editoriale_a_valider"
+    },
+    {
+      "id": "SAISON-CAR",
+      "libelle": "Carême",
+      "theme": {
+        "id": "TH-SAISON-CAR",
+        "libelle": "Discernement, conversion, justice et sobriété",
+        "mots_cles_recherche": [
+          "Discernement",
+          "conversion",
+          "justice",
+          "sobriété"
+        ],
+        "statut": "proposition_editoriale_a_valider"
+      },
+      "statut": "proposition_editoriale_a_valider"
+    },
+    {
+      "id": "SAISON-TRID",
+      "libelle": "Triduum pascal",
+      "theme": {
+        "id": "TH-SAISON-TRID",
+        "libelle": "Service, souffrance, silence et passage",
+        "mots_cles_recherche": [
+          "Service",
+          "souffrance",
+          "silence",
+          "passage"
+        ],
+        "statut": "proposition_editoriale_a_valider"
+      },
+      "statut": "proposition_editoriale_a_valider"
+    },
+    {
+      "id": "SAISON-PAQ",
+      "libelle": "Temps pascal",
+      "theme": {
+        "id": "TH-SAISON-PAQ",
+        "libelle": "Résurrection, témoignage et renouvellement",
+        "mots_cles_recherche": [
+          "Résurrection",
+          "témoignage",
+          "renouvellement"
+        ],
+        "statut": "proposition_editoriale_a_valider"
+      },
+      "statut": "proposition_editoriale_a_valider"
+    },
+    {
+      "id": "SAISON-TO",
+      "libelle": "Temps ordinaire",
+      "theme": {
+        "id": "TH-SAISON-TO",
+        "libelle": "Vie quotidienne, relation et responsabilité",
+        "mots_cles_recherche": [
+          "Vie quotidienne",
+          "relation",
+          "responsabilité"
+        ],
+        "statut": "proposition_editoriale_a_valider"
+      },
+      "statut": "proposition_editoriale_a_valider"
+    }
+  ]
+}

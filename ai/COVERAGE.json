@@ -1,0 +1,46 @@
+{
+  "format": "kristal.ai-coverage/1.0",
+  "state_ref": "urn:kristal:state:calendrier-catholique",
+  "state_logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:403a42aa560a1e4605dc4ffdab8d859bca18097f9c7335eb92362a9ddd6a50a2"
+  },
+  "subject": {
+    "id": null,
+    "label": "Couche thématique du calendrier catholique"
+  },
+  "semantic_ownership": {
+    "owns": [
+      "repères thématiques fixes",
+      "dossiers du temporal non datés",
+      "propositions de rapprochement",
+      "collection éditoriale de thèmes transversaux",
+      "liens thématiques proposés vers les ancrages existants",
+      "charte de participation et de contexte proposée",
+      "référentiel de classification des activités",
+      "modèles d’événements et ratings provisoires",
+      "gabarits de plages horaires réutilisables"
+    ],
+    "does_not_own": [
+      "corpus des textes",
+      "identifiants de passages",
+      "occurrences civiles du temporal",
+      "autorité doctrinale ou liturgique",
+      "horaires effectifs des paroisses et autorisations ecclésiastiques"
+    ]
+  },
+  "canonical_artifact_count": 10,
+  "source_count": 6,
+  "external_reference_count": 0,
+  "materialization_manifest_count": 0,
+  "local_materialization_blob_count": 0,
+  "external_materialization_locator_count": 0,
+  "missing_local_materialization_locator_count": 0,
+  "unlocated_materialization_blob_count": 0,
+  "semantic_closure": "self_contained",
+  "limitations": [
+    "AI read-model files are derived navigation aids, not canonical knowledge.",
+    "Absence from this package is not proof that a proposition is false.",
+    "AI output is proposal-only unless separately accepted into the canon."
+  ]
+}

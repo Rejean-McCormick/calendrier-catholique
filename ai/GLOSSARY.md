@@ -1,0 +1,2 @@
+# Glossaire
+**Repère fixe** : jour récurrent MM-JJ, figure ou fête nominale, sans présomption de célébration effective. **Temporal** : dossier liturgique sans date civile. **Variante** : lecture et thème selon le cycle A, B, C ou commun ABC. **Thème** : libellé éditorial et amorces de recherche. **Rapprochement** : question reliant des axes sans affectation calendaire. **Passage** : unité identifiée dans le corpus externe.

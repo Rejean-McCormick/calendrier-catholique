@@ -1,0 +1,1646 @@
+{
+  "kind": "collection_thematique_transversale",
+  "version": "1.0",
+  "locale": "fr-CA",
+  "perimetre": "Vocabulaire éditorial autonome pour la recherche et la programmation ; aucun rattachement civil du temporal.",
+  "orientations": {
+    "pratique": "Vie quotidienne, situations concrètes, institutions et actions.",
+    "abstrait": "Questions philosophiques, spirituelles, morales ou théologiques."
+  },
+  "records": [
+    {
+      "id": "COL-FAMILLE-P",
+      "famille": "FAMILLE",
+      "orientation": "pratique",
+      "libelle": "Vie familiale et responsabilités parentales",
+      "question_directrice": "Comment partager les responsabilités familiales sans effacer les besoins de chacun ?",
+      "mots_cles_recherche": [
+        "famille",
+        "familial",
+        "parent",
+        "paternité",
+        "maternité",
+        "couple",
+        "grands-parents",
+        "veuvage"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-FAMILLE-A"
+    },
+    {
+      "id": "COL-FAMILLE-A",
+      "famille": "FAMILLE",
+      "orientation": "abstrait",
+      "libelle": "Amour, filiation et appartenance",
+      "question_directrice": "Qu'est-ce qui fonde les liens entre les personnes au-delà de la parenté biologique ?",
+      "mots_cles_recherche": [
+        "famille",
+        "filiation",
+        "appartenance",
+        "amour",
+        "alliance"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-FAMILLE-P"
+    },
+    {
+      "id": "COL-ENFANCE-P",
+      "famille": "ENFANCE",
+      "orientation": "pratique",
+      "libelle": "Protection et éducation des enfants",
+      "question_directrice": "Comment protéger les enfants tout en développant leur capacité de jugement ?",
+      "mots_cles_recherche": [
+        "enfants",
+        "enfance",
+        "jeunes",
+        "jeunesse",
+        "protection"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ENFANCE-A"
+    },
+    {
+      "id": "COL-ENFANCE-A",
+      "famille": "ENFANCE",
+      "orientation": "abstrait",
+      "libelle": "Vulnérabilité et potentiel humain",
+      "question_directrice": "La vulnérabilité est-elle une limite ou une condition de la croissance humaine ?",
+      "mots_cles_recherche": [
+        "vulnérabilité",
+        "enfance",
+        "potentiel",
+        "naissance",
+        "croissance"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ENFANCE-P"
+    },
+    {
+      "id": "COL-FEMMES-P",
+      "famille": "FEMMES",
+      "orientation": "pratique",
+      "libelle": "Place des femmes dans les institutions",
+      "question_directrice": "Comment reconnaître la contribution et la parole des femmes dans la vie collective ?",
+      "mots_cles_recherche": [
+        "femme",
+        "filles",
+        "féminin",
+        "maternité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-FEMMES-A"
+    },
+    {
+      "id": "COL-FEMMES-A",
+      "famille": "FEMMES",
+      "orientation": "abstrait",
+      "libelle": "Dignité, différence et égalité",
+      "question_directrice": "Comment penser l'égalité de dignité sans effacer les différences entre personnes ?",
+      "mots_cles_recherche": [
+        "égalité",
+        "dignité",
+        "différence",
+        "femme",
+        "féminin"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-FEMMES-P"
+    },
+    {
+      "id": "COL-AGES-P",
+      "famille": "AGES",
+      "orientation": "pratique",
+      "libelle": "Vieillissement et liens intergénérationnels",
+      "question_directrice": "Comment soutenir les personnes âgées et valoriser leur expérience ?",
+      "mots_cles_recherche": [
+        "vieillissement",
+        "vieillesse",
+        "grands-parents",
+        "intergénérationnel",
+        "âgées"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-AGES-A"
+    },
+    {
+      "id": "COL-AGES-A",
+      "famille": "AGES",
+      "orientation": "abstrait",
+      "libelle": "Temps vécu et finitude",
+      "question_directrice": "Que signifie vieillir pour un être dont le temps est limité ?",
+      "mots_cles_recherche": [
+        "vieillesse",
+        "temps",
+        "mémoire",
+        "mortalité",
+        "finitude"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-AGES-P"
+    },
+    {
+      "id": "COL-SOIN-P",
+      "famille": "SOIN",
+      "orientation": "pratique",
+      "libelle": "Accès aux soins et accompagnement des malades",
+      "question_directrice": "Comment concilier compétence, accessibilité et attention à la personne ?",
+      "mots_cles_recherche": [
+        "soin",
+        "malade",
+        "maladie",
+        "santé",
+        "médecine",
+        "guérison",
+        "handicap",
+        "douleur"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-SOIN-A"
+    },
+    {
+      "id": "COL-SOIN-A",
+      "famille": "SOIN",
+      "orientation": "abstrait",
+      "libelle": "Souffrance, compassion et sens",
+      "question_directrice": "Comment penser la souffrance sans la justifier ni réduire la personne à son épreuve ?",
+      "mots_cles_recherche": [
+        "souffrance",
+        "compassion",
+        "douleur",
+        "maladie",
+        "épreuve",
+        "guérison"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-SOIN-P"
+    },
+    {
+      "id": "COL-DEUIL-P",
+      "famille": "DEUIL",
+      "orientation": "pratique",
+      "libelle": "Accompagner le deuil et la solitude",
+      "question_directrice": "Comment demeurer présent auprès d'une personne qui a perdu un proche ?",
+      "mots_cles_recherche": [
+        "deuil",
+        "solitude",
+        "veuvage",
+        "morts",
+        "décès"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-DEUIL-A"
+    },
+    {
+      "id": "COL-DEUIL-A",
+      "famille": "DEUIL",
+      "orientation": "abstrait",
+      "libelle": "Mort, résurrection et espérance",
+      "question_directrice": "Comment la perspective de la mort transforme-t-elle la compréhension de l'existence ?",
+      "mots_cles_recherche": [
+        "mort",
+        "résurrection",
+        "deuil",
+        "mortalité",
+        "espérance"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-DEUIL-P"
+    },
+    {
+      "id": "COL-HOSPITALITE-P",
+      "famille": "HOSPITALITE",
+      "orientation": "pratique",
+      "libelle": "Accueil, logement et hospitalité",
+      "question_directrice": "Comment accueillir les personnes sans abri ou sans lieu où demeurer ?",
+      "mots_cles_recherche": [
+        "hospitalité",
+        "accueil",
+        "logement",
+        "sans-abri",
+        "maison",
+        "invitation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-HOSPITALITE-A"
+    },
+    {
+      "id": "COL-HOSPITALITE-A",
+      "famille": "HOSPITALITE",
+      "orientation": "abstrait",
+      "libelle": "Altérité et reconnaissance",
+      "question_directrice": "Que signifie reconnaître l'autre comme un sujet et non comme un étranger abstrait ?",
+      "mots_cles_recherche": [
+        "altérité",
+        "étranger",
+        "accueil",
+        "reconnaissance",
+        "proximité",
+        "hospitalité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-HOSPITALITE-P"
+    },
+    {
+      "id": "COL-PAUVRETE-P",
+      "famille": "PAUVRETE",
+      "orientation": "pratique",
+      "libelle": "Pauvreté et accès aux ressources essentielles",
+      "question_directrice": "Comment répondre aux besoins matériels des personnes exclues ?",
+      "mots_cles_recherche": [
+        "pauvreté",
+        "pauvres",
+        "faim",
+        "nourriture",
+        "besoins matériels",
+        "distribution",
+        "exclusion",
+        "personnes oubliées",
+        "abandonnées"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-PAUVRETE-A"
+    },
+    {
+      "id": "COL-PAUVRETE-A",
+      "famille": "PAUVRETE",
+      "orientation": "abstrait",
+      "libelle": "Justice distributive et bien commun",
+      "question_directrice": "Sur quels principes peut-on répartir les biens et les responsabilités d'une communauté ?",
+      "mots_cles_recherche": [
+        "justice",
+        "partage",
+        "ressources",
+        "bien commun",
+        "inégalités",
+        "solidarité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-PAUVRETE-P"
+    },
+    {
+      "id": "COL-TRAVAIL-P",
+      "famille": "TRAVAIL",
+      "orientation": "pratique",
+      "libelle": "Travail, salaire et repos",
+      "question_directrice": "Comment reconnaître le travail visible et invisible et assurer des conditions dignes ?",
+      "mots_cles_recherche": [
+        "travail",
+        "salariale",
+        "ouvrière",
+        "artisanat",
+        "agriculture",
+        "repos",
+        "charge mentale"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-TRAVAIL-A"
+    },
+    {
+      "id": "COL-TRAVAIL-A",
+      "famille": "TRAVAIL",
+      "orientation": "abstrait",
+      "libelle": "Vocation et sens de l'activité humaine",
+      "question_directrice": "Qu'est-ce qui donne un sens à l'activité humaine au-delà de son utilité immédiate ?",
+      "mots_cles_recherche": [
+        "vocation",
+        "travail",
+        "service",
+        "engagement",
+        "mission"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-TRAVAIL-P"
+    },
+    {
+      "id": "COL-ECONOMIE-P",
+      "famille": "ECONOMIE",
+      "orientation": "pratique",
+      "libelle": "Argent, dette et gestion des biens",
+      "question_directrice": "Comment employer ses ressources avec prudence et générosité ?",
+      "mots_cles_recherche": [
+        "argent",
+        "dette",
+        "richesse",
+        "fortune",
+        "commerce",
+        "économique",
+        "gestion",
+        "accumulation",
+        "propriété"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ECONOMIE-A"
+    },
+    {
+      "id": "COL-ECONOMIE-A",
+      "famille": "ECONOMIE",
+      "orientation": "abstrait",
+      "libelle": "Détachement et liberté intérieure",
+      "question_directrice": "Dans quelles conditions la possession ou le statut limitent-ils notre liberté ?",
+      "mots_cles_recherche": [
+        "détachement",
+        "richesse",
+        "liberté intérieure",
+        "renoncement",
+        "sobriété",
+        "statut social"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ECONOMIE-P"
+    },
+    {
+      "id": "COL-GOUVERNANCE-P",
+      "famille": "GOUVERNANCE",
+      "orientation": "pratique",
+      "libelle": "Administration publique et abus de pouvoir",
+      "question_directrice": "Comment rendre les décisions administratives proportionnées et responsables ?",
+      "mots_cles_recherche": [
+        "administration",
+        "administratif",
+        "gouvernance",
+        "pouvoir",
+        "fiscalité",
+        "état",
+        "recensement",
+        "dirigeant",
+        "politique"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-GOUVERNANCE-A"
+    },
+    {
+      "id": "COL-GOUVERNANCE-A",
+      "famille": "GOUVERNANCE",
+      "orientation": "abstrait",
+      "libelle": "Autorité, légitimité et service",
+      "question_directrice": "Qu'est-ce qui rend l'exercice de l'autorité légitime et quelles en sont les limites ?",
+      "mots_cles_recherche": [
+        "autorité",
+        "pouvoir",
+        "souveraineté",
+        "loi",
+        "service",
+        "responsabilité publique"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-GOUVERNANCE-P"
+    },
+    {
+      "id": "COL-DROIT-P",
+      "famille": "DROIT",
+      "orientation": "pratique",
+      "libelle": "Droits, recours et justice pénale",
+      "question_directrice": "Comment garantir un traitement juste, notamment aux personnes détenues ?",
+      "mots_cles_recherche": [
+        "droit",
+        "justice pénale",
+        "détenus",
+        "recours",
+        "loi",
+        "réinsertion",
+        "discipline"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-DROIT-A"
+    },
+    {
+      "id": "COL-DROIT-A",
+      "famille": "DROIT",
+      "orientation": "abstrait",
+      "libelle": "Loi, conscience et justice",
+      "question_directrice": "Que faire lorsque la loi positive et le jugement moral entrent en tension ?",
+      "mots_cles_recherche": [
+        "loi",
+        "conscience",
+        "désobéissance",
+        "objection",
+        "justice",
+        "intégrité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-DROIT-P"
+    },
+    {
+      "id": "COL-PAIX-P",
+      "famille": "PAIX",
+      "orientation": "pratique",
+      "libelle": "Médiation, conflit et réconciliation",
+      "question_directrice": "Comment résoudre un conflit sans humilier les parties ni ignorer le tort subi ?",
+      "mots_cles_recherche": [
+        "médiation",
+        "conflit",
+        "réconciliation",
+        "paix",
+        "arbitrage",
+        "conciliation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-PAIX-A"
+    },
+    {
+      "id": "COL-PAIX-A",
+      "famille": "PAIX",
+      "orientation": "abstrait",
+      "libelle": "Pardon, miséricorde et réparation",
+      "question_directrice": "Comment articuler le pardon, la justice et la réparation sans les confondre ?",
+      "mots_cles_recherche": [
+        "pardon",
+        "miséricorde",
+        "réparation",
+        "réconciliation",
+        "ennemis"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-PAIX-P"
+    },
+    {
+      "id": "COL-VIOLENCE-P",
+      "famille": "VIOLENCE",
+      "orientation": "pratique",
+      "libelle": "Prévention des violences et protection des victimes",
+      "question_directrice": "Comment une institution peut-elle prévenir les violences et écouter les victimes ?",
+      "mots_cles_recherche": [
+        "violence",
+        "abus",
+        "victime",
+        "exploitation",
+        "esclavage",
+        "persécution",
+        "protection"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-VIOLENCE-A"
+    },
+    {
+      "id": "COL-VIOLENCE-A",
+      "famille": "VIOLENCE",
+      "orientation": "abstrait",
+      "libelle": "Mal, responsabilité et liberté",
+      "question_directrice": "Comment penser le mal et la responsabilité humaine sans nier la liberté ni la vulnérabilité ?",
+      "mots_cles_recherche": [
+        "violence",
+        "mal",
+        "responsabilité",
+        "liberté",
+        "tentation",
+        "épreuve"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-VIOLENCE-P"
+    },
+    {
+      "id": "COL-MIGRATION-P",
+      "famille": "MIGRATION",
+      "orientation": "pratique",
+      "libelle": "Migration, exil et accueil des réfugiés",
+      "question_directrice": "Comment faciliter l'accueil et la participation des personnes déplacées ?",
+      "mots_cles_recherche": [
+        "migration",
+        "immigration",
+        "exil",
+        "déplacement",
+        "réfugié",
+        "étranger",
+        "frontières",
+        "voyage"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-MIGRATION-A"
+    },
+    {
+      "id": "COL-MIGRATION-A",
+      "famille": "MIGRATION",
+      "orientation": "abstrait",
+      "libelle": "Identité, appartenance et enracinement",
+      "question_directrice": "L'identité dépend-elle du lieu, de la mémoire ou des relations que l'on construit ?",
+      "mots_cles_recherche": [
+        "identité",
+        "appartenance",
+        "culture",
+        "exil",
+        "enracinement",
+        "pèlerinage"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-MIGRATION-P"
+    },
+    {
+      "id": "COL-CULTURES-P",
+      "famille": "CULTURES",
+      "orientation": "pratique",
+      "libelle": "Rencontre interculturelle et mémoire coloniale",
+      "question_directrice": "Comment reconnaître les héritages et les voix des peuples dans un dialogue respectueux ?",
+      "mots_cles_recherche": [
+        "colonial",
+        "autochtone",
+        "interculturel",
+        "culture",
+        "peuples",
+        "racisme",
+        "rencontre culturelle"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CULTURES-A"
+    },
+    {
+      "id": "COL-CULTURES-A",
+      "famille": "CULTURES",
+      "orientation": "abstrait",
+      "libelle": "Universalité et diversité",
+      "question_directrice": "Comment concevoir une communauté universelle sans uniformiser les cultures ?",
+      "mots_cles_recherche": [
+        "diversité",
+        "pluralité",
+        "unité",
+        "culture",
+        "universalité",
+        "peuples"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CULTURES-P"
+    },
+    {
+      "id": "COL-RELIGIONS-P",
+      "famille": "RELIGIONS",
+      "orientation": "pratique",
+      "libelle": "Coexistence religieuse et liberté de croire",
+      "question_directrice": "Comment vivre ensemble avec des convictions religieuses différentes ?",
+      "mots_cles_recherche": [
+        "religieuse",
+        "croire",
+        "minoritaire",
+        "traditions",
+        "coexistence",
+        "dialogue religieux",
+        "persécution"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-RELIGIONS-A"
+    },
+    {
+      "id": "COL-RELIGIONS-A",
+      "famille": "RELIGIONS",
+      "orientation": "abstrait",
+      "libelle": "Foi, doute et liberté d'adhésion",
+      "question_directrice": "Quelle place le doute et la liberté occupent-ils dans un acte de foi ?",
+      "mots_cles_recherche": [
+        "foi",
+        "doute",
+        "conviction",
+        "liberté d'adhésion",
+        "croire",
+        "preuve"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-RELIGIONS-P"
+    },
+    {
+      "id": "COL-EDUCATION-P",
+      "famille": "EDUCATION",
+      "orientation": "pratique",
+      "libelle": "Éducation populaire et accès au savoir",
+      "question_directrice": "Comment rendre l'apprentissage accessible à tous les âges et à toutes les conditions ?",
+      "mots_cles_recherche": [
+        "éducation",
+        "école",
+        "enseignement",
+        "apprentissage",
+        "savoir",
+        "pédagogie",
+        "formation",
+        "enseignant"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-EDUCATION-A"
+    },
+    {
+      "id": "COL-EDUCATION-A",
+      "famille": "EDUCATION",
+      "orientation": "abstrait",
+      "libelle": "Connaissance, sagesse et vérité",
+      "question_directrice": "Quelle différence existe-t-il entre accumuler des connaissances et devenir sage ?",
+      "mots_cles_recherche": [
+        "savoir",
+        "sagesse",
+        "connaissance",
+        "vérité",
+        "érudition",
+        "étude"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-EDUCATION-P"
+    },
+    {
+      "id": "COL-LANGUES-P",
+      "famille": "LANGUES",
+      "orientation": "pratique",
+      "libelle": "Traduction et accessibilité des textes",
+      "question_directrice": "Comment rendre un patrimoine écrit accessible sans perdre les nuances des textes ?",
+      "mots_cles_recherche": [
+        "langue",
+        "traduction",
+        "livres",
+        "édition",
+        "accessibilité",
+        "communication",
+        "interprétation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-LANGUES-A"
+    },
+    {
+      "id": "COL-LANGUES-A",
+      "famille": "LANGUES",
+      "orientation": "abstrait",
+      "libelle": "Langage, sens et interprétation",
+      "question_directrice": "Dans quelle mesure les mots peuvent-ils exprimer une expérience ou une vérité ?",
+      "mots_cles_recherche": [
+        "langage",
+        "parole",
+        "interprétation",
+        "traduction",
+        "langues",
+        "symboles"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-LANGUES-P"
+    },
+    {
+      "id": "COL-PAROLE-P",
+      "famille": "PAROLE",
+      "orientation": "pratique",
+      "libelle": "Prise de parole, écoute et débat public",
+      "question_directrice": "Comment organiser une parole publique respectueuse, argumentée et accessible ?",
+      "mots_cles_recherche": [
+        "parole",
+        "dialogue",
+        "écoute",
+        "rhétorique",
+        "communication",
+        "débat",
+        "conversation",
+        "argumentation",
+        "prédicateur"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-PAROLE-A"
+    },
+    {
+      "id": "COL-PAROLE-A",
+      "famille": "PAROLE",
+      "orientation": "abstrait",
+      "libelle": "Vérité, témoignage et crédibilité",
+      "question_directrice": "Comment distinguer une conviction sincère d'une affirmation vraie et digne de confiance ?",
+      "mots_cles_recherche": [
+        "vérité",
+        "témoignage",
+        "crédibilité",
+        "sincérité",
+        "preuve",
+        "conviction"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-PAROLE-P"
+    },
+    {
+      "id": "COL-TECHNOLOGIE-P",
+      "famille": "TECHNOLOGIE",
+      "orientation": "pratique",
+      "libelle": "Technologies, médias et transmission",
+      "question_directrice": "Comment les outils numériques peuvent-ils soutenir la transmission et la rencontre humaine ?",
+      "mots_cles_recherche": [
+        "technologie",
+        "communication de masse",
+        "édition",
+        "communication",
+        "transmission"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-TECHNOLOGIE-A"
+    },
+    {
+      "id": "COL-TECHNOLOGIE-A",
+      "famille": "TECHNOLOGIE",
+      "orientation": "abstrait",
+      "libelle": "Technique, attention et autonomie",
+      "question_directrice": "Comment la technique modifie-t-elle la liberté, l'attention et la relation aux autres ?",
+      "mots_cles_recherche": [
+        "technologie",
+        "attention",
+        "autonomie",
+        "innovation",
+        "communication"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-TECHNOLOGIE-P"
+    },
+    {
+      "id": "COL-MEMOIRE-P",
+      "famille": "MEMOIRE",
+      "orientation": "pratique",
+      "libelle": "Patrimoine, histoire et transmission",
+      "question_directrice": "Comment conserver et transmettre une mémoire collective sans en masquer les tensions ?",
+      "mots_cles_recherche": [
+        "mémoire",
+        "histoire",
+        "patrimoine",
+        "transmission",
+        "tradition",
+        "fondation",
+        "récit"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-MEMOIRE-A"
+    },
+    {
+      "id": "COL-MEMOIRE-A",
+      "famille": "MEMOIRE",
+      "orientation": "abstrait",
+      "libelle": "Mémoire, identité et continuité",
+      "question_directrice": "Comment une personne ou une institution reste-t-elle elle-même en changeant ?",
+      "mots_cles_recherche": [
+        "mémoire",
+        "identité",
+        "continuité",
+        "tradition",
+        "renouvellement"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-MEMOIRE-P"
+    },
+    {
+      "id": "COL-COMMUNAUTE-P",
+      "famille": "COMMUNAUTE",
+      "orientation": "pratique",
+      "libelle": "Vie communautaire, entraide et bénévolat",
+      "question_directrice": "Comment organiser l'entraide locale et répartir les responsabilités ?",
+      "mots_cles_recherche": [
+        "communauté",
+        "communautaire",
+        "entraide",
+        "solidarité",
+        "coopération",
+        "projet collectif",
+        "vie commune",
+        "service discret"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-COMMUNAUTE-A"
+    },
+    {
+      "id": "COL-COMMUNAUTE-A",
+      "famille": "COMMUNAUTE",
+      "orientation": "abstrait",
+      "libelle": "Personne, communauté et interdépendance",
+      "question_directrice": "Comment concilier autonomie personnelle et dépendance mutuelle ?",
+      "mots_cles_recherche": [
+        "communauté",
+        "interdépendance",
+        "appartenance",
+        "solidarité",
+        "autonomie",
+        "relation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-COMMUNAUTE-P"
+    },
+    {
+      "id": "COL-AMITIE-P",
+      "famille": "AMITIE",
+      "orientation": "pratique",
+      "libelle": "Amitié, isolement et relations de proximité",
+      "question_directrice": "Comment entretenir des liens durables et accueillir les personnes isolées ?",
+      "mots_cles_recherche": [
+        "amitié",
+        "solitude",
+        "compagnonnage",
+        "proximité",
+        "relations humaines"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-AMITIE-A"
+    },
+    {
+      "id": "COL-AMITIE-A",
+      "famille": "AMITIE",
+      "orientation": "abstrait",
+      "libelle": "Amour, don et réciprocité",
+      "question_directrice": "L'amour exige-t-il la réciprocité ou peut-il demeurer gratuit ?",
+      "mots_cles_recherche": [
+        "amour",
+        "don",
+        "non-réciprocité",
+        "gratitude",
+        "amitié",
+        "générosité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-AMITIE-P"
+    },
+    {
+      "id": "COL-HABITUDES-P",
+      "famille": "HABITUDES",
+      "orientation": "pratique",
+      "libelle": "Habitudes de vie, sobriété et gestion du temps",
+      "question_directrice": "Comment modifier ses habitudes sans confondre discipline et contrainte ?",
+      "mots_cles_recherche": [
+        "habitude",
+        "sobriété",
+        "rythmes",
+        "discipline",
+        "ascèse",
+        "repos",
+        "petites actions",
+        "répétition"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-HABITUDES-A"
+    },
+    {
+      "id": "COL-HABITUDES-A",
+      "famille": "HABITUDES",
+      "orientation": "abstrait",
+      "libelle": "Désir, volonté et maîtrise de soi",
+      "question_directrice": "Comment le désir et la volonté contribuent-ils à une liberté véritable ?",
+      "mots_cles_recherche": [
+        "désir",
+        "maîtrise",
+        "volonté",
+        "tentation",
+        "ascèse",
+        "discipline",
+        "sobriété"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-HABITUDES-P"
+    },
+    {
+      "id": "COL-DECISION-P",
+      "famille": "DECISION",
+      "orientation": "pratique",
+      "libelle": "Choix de vie et discernement quotidien",
+      "question_directrice": "Comment prendre une décision responsable en situation d'incertitude ?",
+      "mots_cles_recherche": [
+        "discernement",
+        "choix",
+        "décision",
+        "conseil",
+        "consentement",
+        "prévoyance",
+        "vocation",
+        "révision"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-DECISION-A"
+    },
+    {
+      "id": "COL-DECISION-A",
+      "famille": "DECISION",
+      "orientation": "abstrait",
+      "libelle": "Conscience, liberté et discernement",
+      "question_directrice": "Comment la conscience se forme-t-elle et comment discerner ses propres motivations ?",
+      "mots_cles_recherche": [
+        "conscience",
+        "discernement",
+        "liberté",
+        "consentement",
+        "conviction",
+        "vocation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-DECISION-P"
+    },
+    {
+      "id": "COL-CONTEMPLATION-P",
+      "famille": "CONTEMPLATION",
+      "orientation": "pratique",
+      "libelle": "Silence, prière et rythmes de recueillement",
+      "question_directrice": "Comment ménager des temps de silence et de prière dans le quotidien ?",
+      "mots_cles_recherche": [
+        "silence",
+        "prière",
+        "contemplation",
+        "recueillement",
+        "méditation",
+        "retrait",
+        "intériorité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CONTEMPLATION-A"
+    },
+    {
+      "id": "COL-CONTEMPLATION-A",
+      "famille": "CONTEMPLATION",
+      "orientation": "abstrait",
+      "libelle": "Intériorité, mystique et présence de Dieu",
+      "question_directrice": "Comment comprendre l'expérience intérieure et le langage qui tente de dire la présence de Dieu ?",
+      "mots_cles_recherche": [
+        "intériorité",
+        "mystique",
+        "dieu",
+        "contemplation",
+        "prière",
+        "nuit intérieure",
+        "expérience intérieure"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CONTEMPLATION-P"
+    },
+    {
+      "id": "COL-INSTITUTION-P",
+      "famille": "INSTITUTION",
+      "orientation": "pratique",
+      "libelle": "Réforme et responsabilité des institutions",
+      "question_directrice": "Comment améliorer une institution sans perdre ce qui fonde sa mission ?",
+      "mots_cles_recherche": [
+        "réforme",
+        "institution",
+        "gouvernance",
+        "organisation",
+        "renouvellement",
+        "succession",
+        "participation",
+        "adaptation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-INSTITUTION-A"
+    },
+    {
+      "id": "COL-INSTITUTION-A",
+      "famille": "INSTITUTION",
+      "orientation": "abstrait",
+      "libelle": "Tradition, changement et unité",
+      "question_directrice": "Comment discerner entre fidélité à une tradition et simple maintien d'une coutume ?",
+      "mots_cles_recherche": [
+        "tradition",
+        "continuité",
+        "unité",
+        "réforme",
+        "coutume",
+        "renouveau",
+        "innovation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-INSTITUTION-P"
+    },
+    {
+      "id": "COL-ART-P",
+      "famille": "ART",
+      "orientation": "pratique",
+      "libelle": "Arts, musique et patrimoine sacré",
+      "question_directrice": "Comment faire des arts et des lieux sacrés des espaces de transmission ?",
+      "mots_cles_recherche": [
+        "art",
+        "musique",
+        "architecture",
+        "poésie",
+        "images",
+        "patrimoine",
+        "symboles"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ART-A"
+    },
+    {
+      "id": "COL-ART-A",
+      "famille": "ART",
+      "orientation": "abstrait",
+      "libelle": "Beauté, symbole et transcendance",
+      "question_directrice": "Comment l'expérience esthétique peut-elle ouvrir à une réalité qui dépasse l'objet sensible ?",
+      "mots_cles_recherche": [
+        "beauté",
+        "symbole",
+        "art",
+        "poésie",
+        "musique",
+        "lumière",
+        "images"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ART-P"
+    },
+    {
+      "id": "COL-CREATION-P",
+      "famille": "CREATION",
+      "orientation": "pratique",
+      "libelle": "Écologie, agriculture et responsabilité environnementale",
+      "question_directrice": "Comment prendre soin des milieux naturels dans les pratiques ordinaires ?",
+      "mots_cles_recherche": [
+        "nature",
+        "création",
+        "agriculture",
+        "écologie",
+        "solstice"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CREATION-A"
+    },
+    {
+      "id": "COL-CREATION-A",
+      "famille": "CREATION",
+      "orientation": "abstrait",
+      "libelle": "Création, nature et temps cosmique",
+      "question_directrice": "Comment penser la relation entre la création, les cycles naturels et l'existence humaine ?",
+      "mots_cles_recherche": [
+        "création",
+        "nature",
+        "solstice",
+        "lumière",
+        "temps",
+        "science"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CREATION-P"
+    },
+    {
+      "id": "COL-SCIENCE-P",
+      "famille": "SCIENCE",
+      "orientation": "pratique",
+      "libelle": "Culture scientifique et dialogue entre savoirs",
+      "question_directrice": "Comment discuter des résultats scientifiques et des convictions religieuses avec rigueur ?",
+      "mots_cles_recherche": [
+        "science",
+        "raison",
+        "preuve",
+        "argumentation",
+        "philosophie"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-SCIENCE-A"
+    },
+    {
+      "id": "COL-SCIENCE-A",
+      "famille": "SCIENCE",
+      "orientation": "abstrait",
+      "libelle": "Foi et raison",
+      "question_directrice": "Quelles sont les possibilités et les limites de la raison dans la recherche de Dieu ?",
+      "mots_cles_recherche": [
+        "foi",
+        "raison",
+        "dieu",
+        "science",
+        "philosophie",
+        "preuve",
+        "vérité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-SCIENCE-P"
+    },
+    {
+      "id": "COL-CRISE-P",
+      "famille": "CRISE",
+      "orientation": "pratique",
+      "libelle": "Courage et solidarité dans les crises",
+      "question_directrice": "Comment agir de façon responsable lorsque la peur ou l'incertitude s'imposent ?",
+      "mots_cles_recherche": [
+        "crise",
+        "peur",
+        "adversité",
+        "courage",
+        "persévérance",
+        "épuisement",
+        "secours",
+        "reconstruction"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CRISE-A"
+    },
+    {
+      "id": "COL-CRISE-A",
+      "famille": "CRISE",
+      "orientation": "abstrait",
+      "libelle": "Espérance, confiance et incertitude",
+      "question_directrice": "Qu'est-ce qui distingue l'espérance de la simple certitude d'un résultat favorable ?",
+      "mots_cles_recherche": [
+        "espérance",
+        "confiance",
+        "attente",
+        "avenir",
+        "incertitude",
+        "patience",
+        "persévérance"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-CRISE-P"
+    },
+    {
+      "id": "COL-ENGAGEMENT-P",
+      "famille": "ENGAGEMENT",
+      "orientation": "pratique",
+      "libelle": "Engagement citoyen et service public",
+      "question_directrice": "Comment assumer une responsabilité publique tout en restant fidèle à ses convictions ?",
+      "mots_cles_recherche": [
+        "civique",
+        "engagement",
+        "service",
+        "responsabilité publique",
+        "militaire",
+        "politique",
+        "mission"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ENGAGEMENT-A"
+    },
+    {
+      "id": "COL-ENGAGEMENT-A",
+      "famille": "ENGAGEMENT",
+      "orientation": "abstrait",
+      "libelle": "Fidélité, courage et intégrité morale",
+      "question_directrice": "Qu'est-ce qui justifie la fidélité à une conviction lorsqu'elle entraîne un coût personnel ?",
+      "mots_cles_recherche": [
+        "fidélité",
+        "courage",
+        "intégrité",
+        "loyauté",
+        "conviction",
+        "persévérance"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-ENGAGEMENT-P"
+    },
+    {
+      "id": "COL-REPUTATION-P",
+      "famille": "REPUTATION",
+      "orientation": "pratique",
+      "libelle": "Rumeurs, préjugés et réputation",
+      "question_directrice": "Comment éviter de propager des jugements injustes sur autrui ?",
+      "mots_cles_recherche": [
+        "rumeur",
+        "réputation",
+        "préjugés",
+        "stigmatisation",
+        "hypocrisie",
+        "jugement",
+        "critique"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-REPUTATION-A"
+    },
+    {
+      "id": "COL-REPUTATION-A",
+      "famille": "REPUTATION",
+      "orientation": "abstrait",
+      "libelle": "Humilité et connaissance de soi",
+      "question_directrice": "Comment reconnaître les limites de son propre jugement sans renoncer à rechercher la vérité ?",
+      "mots_cles_recherche": [
+        "humilité",
+        "jugement",
+        "lucidité",
+        "sincérité",
+        "transformation du regard",
+        "connaissance de soi"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-REPUTATION-P"
+    },
+    {
+      "id": "COL-MISSION-P",
+      "famille": "MISSION",
+      "orientation": "pratique",
+      "libelle": "Transmission de la foi et participation des laïcs",
+      "question_directrice": "Comment partager une conviction religieuse sans imposer l'adhésion ?",
+      "mots_cles_recherche": [
+        "mission",
+        "transmission de la foi",
+        "évangélisation",
+        "témoignage",
+        "disciples",
+        "pastoral",
+        "catéchèse"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-MISSION-A"
+    },
+    {
+      "id": "COL-MISSION-A",
+      "famille": "MISSION",
+      "orientation": "abstrait",
+      "libelle": "Église, communion et pluralité des vocations",
+      "question_directrice": "Comment l'unité d'une communauté croyante peut-elle accueillir la diversité de ses membres ?",
+      "mots_cles_recherche": [
+        "église",
+        "communion",
+        "vocation",
+        "unité",
+        "disciples",
+        "communauté",
+        "mission"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-MISSION-P"
+    },
+    {
+      "id": "COL-LITURGIE-P",
+      "famille": "LITURGIE",
+      "orientation": "pratique",
+      "libelle": "Participation aux célébrations et vie des lieux sacrés",
+      "question_directrice": "Comment favoriser l'accès aux lieux et aux pratiques de la communauté sans confondre leurs fonctions ?",
+      "mots_cles_recherche": [
+        "liturgique",
+        "liturgie",
+        "spiritualité populaire",
+        "pèlerinage",
+        "architecture",
+        "repas"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-LITURGIE-A"
+    },
+    {
+      "id": "COL-LITURGIE-A",
+      "famille": "LITURGIE",
+      "orientation": "abstrait",
+      "libelle": "Rite, sacrement et présence",
+      "question_directrice": "Comment un geste, une parole ou un rite peut-il devenir porteur d'une signification spirituelle ?",
+      "mots_cles_recherche": [
+        "rite",
+        "sacrement",
+        "alliance",
+        "communion",
+        "repas",
+        "présence",
+        "liturgie"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-LITURGIE-P"
+    },
+    {
+      "id": "COL-INCARNATION-P",
+      "famille": "INCARNATION",
+      "orientation": "pratique",
+      "libelle": "Naissance, accueil et soin des corps",
+      "question_directrice": "Comment une communauté accueille-t-elle une nouvelle vie et soutient-elle les personnes vulnérables ?",
+      "mots_cles_recherche": [
+        "naissance",
+        "maternité",
+        "corps",
+        "incarnation",
+        "enfance",
+        "hospitalité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-INCARNATION-A"
+    },
+    {
+      "id": "COL-INCARNATION-A",
+      "famille": "INCARNATION",
+      "orientation": "abstrait",
+      "libelle": "Incarnation, corps et dignité",
+      "question_directrice": "Que signifie pour la pensée chrétienne l'affirmation de l'incarnation et de la dignité du corps ?",
+      "mots_cles_recherche": [
+        "incarnation",
+        "corps",
+        "christologique",
+        "naissance",
+        "dignité",
+        "christ"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-INCARNATION-P"
+    },
+    {
+      "id": "COL-GRACE-P",
+      "famille": "GRACE",
+      "orientation": "pratique",
+      "libelle": "Changement de vie et seconde chance",
+      "question_directrice": "Comment permettre à une personne de recommencer sans effacer sa responsabilité ?",
+      "mots_cles_recherche": [
+        "conversion",
+        "changement de vie",
+        "réintégration",
+        "transformation",
+        "renouvellement",
+        "retour"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-GRACE-A"
+    },
+    {
+      "id": "COL-GRACE-A",
+      "famille": "GRACE",
+      "orientation": "abstrait",
+      "libelle": "Grâce, liberté et conversion",
+      "question_directrice": "Comment penser ensemble l'initiative divine, la liberté humaine et la transformation intérieure ?",
+      "mots_cles_recherche": [
+        "grâce",
+        "conversion",
+        "liberté",
+        "transformation",
+        "renouvellement"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-GRACE-P"
+    },
+    {
+      "id": "COL-TRINITE-P",
+      "famille": "TRINITE",
+      "orientation": "pratique",
+      "libelle": "Coopération et diversité des responsabilités",
+      "question_directrice": "Comment répartir les rôles sans hiérarchiser la dignité des personnes ?",
+      "mots_cles_recherche": [
+        "coopération",
+        "pluralité",
+        "diversité",
+        "responsabilité mutuelle",
+        "relation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-TRINITE-A"
+    },
+    {
+      "id": "COL-TRINITE-A",
+      "famille": "TRINITE",
+      "orientation": "abstrait",
+      "libelle": "Trinité, unité et relation",
+      "question_directrice": "Comment penser l'unité et la distinction dans le mystère trinitaire ?",
+      "mots_cles_recherche": [
+        "trinité",
+        "unité",
+        "relation",
+        "pluralité",
+        "diversité"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-TRINITE-P"
+    },
+    {
+      "id": "COL-JOIE-P",
+      "famille": "JOIE",
+      "orientation": "pratique",
+      "libelle": "Joie quotidienne, gratitude et célébration",
+      "question_directrice": "Comment cultiver la gratitude et partager les moments heureux ?",
+      "mots_cles_recherche": [
+        "joie",
+        "gratitude",
+        "reconnaissance",
+        "générosité",
+        "conversation"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-JOIE-A"
+    },
+    {
+      "id": "COL-JOIE-A",
+      "famille": "JOIE",
+      "orientation": "abstrait",
+      "libelle": "Bonheur, béatitude et désir du bien",
+      "question_directrice": "Le bonheur se réduit-il à une satisfaction ou suppose-t-il une orientation de l'existence ?",
+      "mots_cles_recherche": [
+        "joie",
+        "bonheur",
+        "béatitude",
+        "désir",
+        "espérance",
+        "amour"
+      ],
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:extension-thematique-editoriale"
+      ],
+      "theme_complementaire_ref": "COL-JOIE-P"
+    }
+  ],
+  "liaison_corpus": {
+    "cardinalite": "plusieurs-a-plusieurs",
+    "cle_locale": "id",
+    "passages_refs": [],
+    "statut": "corpus_externe_non_fourni"
+  }
+}

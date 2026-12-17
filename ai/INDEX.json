@@ -1,0 +1,227 @@
+{
+  "format": "kristal.ai-index/1.0",
+  "state_ref": "urn:kristal:state:calendrier-catholique",
+  "state_logical_commitment": {
+    "profile": "kristal.state-commitment/jcs-sha256-v1",
+    "digest": "sha256:403a42aa560a1e4605dc4ffdab8d859bca18097f9c7335eb92362a9ddd6a50a2"
+  },
+  "files": [
+    {
+      "path": "canon/domain/charte-contexte.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 4592,
+      "sha256": "sha256:30c85914015db76172cf62865b1fc3a2f30f6ba7707eff211ddce17822eff371",
+      "artifact_id": "urn:kristal:calendrier-catholique:charte-contexte",
+      "logical_contract": {
+        "id": "calendrier-catholique.charte-contexte",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/collection-themes.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 51150,
+      "sha256": "sha256:9490898743676c80234d5c95e410f8fd189a1e17af2101a322f8b9e47ab51b79",
+      "artifact_id": "urn:kristal:calendrier-catholique:collection-themes",
+      "logical_contract": {
+        "id": "calendrier-catholique.collection-themes",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/evenements-contextualises.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 2589424,
+      "sha256": "sha256:17a13499f39dce21451f9bccd91403a514212ff27a6b75e568b2e5e246136994",
+      "artifact_id": "urn:kristal:calendrier-catholique:evenements-contextualises",
+      "logical_contract": {
+        "id": "calendrier-catholique.evenements-contextualises",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/jours-fixes.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 197414,
+      "sha256": "sha256:677855f0e67fea303825f9aa7e6d3827d1b86638e07b1b0d8f2a0a41da541086",
+      "artifact_id": "urn:kristal:calendrier-catholique:jours-fixes",
+      "logical_contract": {
+        "id": "calendrier-catholique.jours-fixes",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/liens-themes.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 574396,
+      "sha256": "sha256:8501297d6c2283599d3afef4a41d20135a38ec06b64f579ec26a06ee2a06ad28",
+      "artifact_id": "urn:kristal:calendrier-catholique:liens-themes",
+      "logical_contract": {
+        "id": "calendrier-catholique.liens-themes",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/programmation-horaire.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 1776663,
+      "sha256": "sha256:b5eb59f38cc798c473c17b59e4c14714e5dd0b010ed06adb4afd4df19dee710b",
+      "artifact_id": "urn:kristal:calendrier-catholique:programmation-horaire",
+      "logical_contract": {
+        "id": "calendrier-catholique.programmation-horaire",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/rapprochements.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 8998,
+      "sha256": "sha256:e58f71a045368988ddca52aa18301d548e8596d70e7554a8e678fb1e980c2ccb",
+      "artifact_id": "urn:kristal:calendrier-catholique:rapprochements",
+      "logical_contract": {
+        "id": "calendrier-catholique.rapprochements",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/referentiel-ratings.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 3262,
+      "sha256": "sha256:c4d15ede7503101bff7cd440e7e7b5f593faa1a26b486fa7ea20e9f68a07e7c0",
+      "artifact_id": "urn:kristal:calendrier-catholique:referentiel-ratings",
+      "logical_contract": {
+        "id": "calendrier-catholique.referentiel-ratings",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/domain/temporal-mobile.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 118445,
+      "sha256": "sha256:1185ae8cbb046794af42daf5928a48ca8809e631f3e5f76af244de469037939a",
+      "artifact_id": "urn:kristal:calendrier-catholique:temporal-mobile",
+      "logical_contract": {
+        "id": "calendrier-catholique.temporal-mobile",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/epistemic/statut.json",
+      "role": "canonical_content",
+      "media_type": "application/json",
+      "size": 1142,
+      "sha256": "sha256:45b9909cfaab1be8fd4f6a36a767e8216a7036a612b54e20723b5bd5fe622140",
+      "artifact_id": "urn:kristal:calendrier-catholique:statut-editorial",
+      "logical_contract": {
+        "id": "calendrier-catholique.statut-editorial",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "path": "canon/state.index.json",
+      "role": "semantic_index",
+      "media_type": "application/json",
+      "size": 4055,
+      "sha256": "sha256:b5cecdfc078a7a9ad395ab84b50bb1f27a980a3e368ad528c556084a386503ec"
+    },
+    {
+      "path": "docs/00_INTENT_AND_SCOPE.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 365,
+      "sha256": "sha256:2e53b1e6f4b8149c7af2cf2a72d20db356ddf1fabe86597a2b7bbe85f09e8317"
+    },
+    {
+      "path": "docs/01_SEMANTIC_BOUNDARY.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 470,
+      "sha256": "sha256:8152eee99185b32b26301a0024a31d60f098fec0fbfe73943cee89b76719eca0"
+    },
+    {
+      "path": "docs/02_NATIVE_MODEL.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 1613,
+      "sha256": "sha256:7bc1c1373da40659bf0c9658bf61ec1c1d22f802a4c2eac2835d15696282f4ad"
+    },
+    {
+      "path": "docs/03_EPISTEMIC_MODEL.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 1056,
+      "sha256": "sha256:f8b2caf263720c99aba343b2e1a8baddfc6ec6f533bf41fd8c36a237e9e1237e"
+    },
+    {
+      "path": "docs/04_CANONICAL_DERIVED.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 492,
+      "sha256": "sha256:73c20ea22c39e1ac6500f34bdd59931b38cf98ce4a0b226bd2fb1ce1289a4105"
+    },
+    {
+      "path": "docs/05_ORIENTATIONS.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 801,
+      "sha256": "sha256:8bb13bfad9c65ceb9e7bd4cd86f72cb77332706bb4b8637ece875ccf24b39045"
+    },
+    {
+      "path": "docs/06_VALIDATION.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 960,
+      "sha256": "sha256:53cca1982a11cc7b1006b831e74738f24e6dea7ae7be7030b36d981515381c56"
+    },
+    {
+      "path": "docs/07_HOSTING_AND_PUBLICATION.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 251,
+      "sha256": "sha256:847c446348c48f8d3dfb79864c9e6fb845a4492bb666184cf2f5cc434792dfd4"
+    },
+    {
+      "path": "docs/08_GLOSSARY.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 439,
+      "sha256": "sha256:91f3abfbbf7e87454bbcb84c32abc0dede764c1ab9bee46ab71f79aa7eb5b620"
+    },
+    {
+      "path": "docs/PROFILE_NOTES.md",
+      "role": "documentation",
+      "media_type": "text/markdown",
+      "size": 241,
+      "sha256": "sha256:df3c15e1f9b4dab3b6d25885613461711945b146030e662914f3afe5bc919141"
+    },
+    {
+      "path": "sources/source-catalog.json",
+      "role": "provenance_catalog",
+      "media_type": "application/json",
+      "size": 1861,
+      "sha256": "sha256:e854eb986bb4a0997cea18bacfd509a6fa73cc609daf746f3addcf9c2049c223"
+    },
+    {
+      "path": "state/state-snapshot.json",
+      "role": "state_snapshot",
+      "media_type": "application/vnd.kristal.state-snapshot+json",
+      "size": 4275,
+      "sha256": "sha256:2daf9e46a5caee188ec9ddef0ca0469992b40483bdecbe5f5a04dce4927553a6",
+      "state_ref": "urn:kristal:state:calendrier-catholique",
+      "logical_commitment": {
+        "profile": "kristal.state-commitment/jcs-sha256-v1",
+        "digest": "sha256:403a42aa560a1e4605dc4ffdab8d859bca18097f9c7335eb92362a9ddd6a50a2"
+      }
+    }
+  ],
+  "materialization_blobs": []
+}

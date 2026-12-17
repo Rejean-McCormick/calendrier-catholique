@@ -1,0 +1,269 @@
+{
+  "kind": "rapprochements_thematiques",
+  "version": "1.0",
+  "records": [
+    {
+      "id": "Q-001",
+      "question": "Comment l’accueil des malades peut-il devenir une rencontre au-delà des différences culturelles ?",
+      "axes": [
+        "Accueil des malades et humilité",
+        "Altérité, recherche et rencontre des cultures"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-002",
+      "question": "Comment l’accès des filles à l’éducation favorise-t-il la découverte d’une vocation libre ?",
+      "axes": [
+        "Éducation des filles et accès au savoir",
+        "Identité, dignité et vocation"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-003",
+      "question": "Comment la raison et la foi permettent-elles de discerner les appels à changer de vie ?",
+      "axes": [
+        "Foi et raison",
+        "Parole, conversion et engagement"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-004",
+      "question": "Comment les soins et les institutions peuvent-ils rendre leur autonomie aux personnes exploitées ?",
+      "axes": [
+        "Esclavage et protection des enfants",
+        "Soin, solitude et disponibilité"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-005",
+      "question": "Comment la traduction des textes ouvre-t-elle un espace de liberté intérieure ?",
+      "axes": [
+        "Langues et accessibilité du savoir",
+        "Épreuve, tentation et liberté"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-006",
+      "question": "Comment la paternité et le travail invisible donnent-ils une forme quotidienne au don de soi ?",
+      "axes": [
+        "Paternité et travail invisible",
+        "Don de soi, fécondité et mortalité"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-007",
+      "question": "Comment reconnaître la parole des femmes dans une communauté où chacun dépend des autres ?",
+      "axes": [
+        "Autorité intellectuelle des femmes",
+        "Interdépendance et croissance"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-008",
+      "question": "Quand la fidélité à sa conscience permet-elle de traverser une crise politique ?",
+      "axes": [
+        "Loi, conscience et État",
+        "Peur, confiance et crises collectives"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-009",
+      "question": "Quelle place les communautés accordent-elles au témoignage des femmes et à l’écoute ?",
+      "axes": [
+        "Parole des femmes et témoignage",
+        "Repos, compassion et conduite des communautés"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-010",
+      "question": "Comment le discernement peut-il guider la distribution de ressources communes ?",
+      "axes": [
+        "Discernement et liberté intérieure",
+        "Nourriture, abondance et distribution"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-011",
+      "question": "Comment l’empathie et la philosophie soutiennent-elles les personnes éprouvées ?",
+      "axes": [
+        "Empathie, philosophie et persécution",
+        "Épuisement, nourriture et espérance"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-012",
+      "question": "Comment les sciences et la théologie peuvent-elles éclairer le coût de l’engagement humain ?",
+      "axes": [
+        "Science, création et argumentation",
+        "Identité, conviction et coût de l'engagement"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-013",
+      "question": "Comment une conception de la famille humaine peut-elle fonder une responsabilité envers la création ?",
+      "axes": [
+        "Création, pauvreté et fraternité",
+        "Couple, fidélité et protection des enfants"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-014",
+      "question": "Comment les technologies peuvent-elles être mises au service de la transmission plutôt que de l’accumulation ?",
+      "axes": [
+        "Technologie et transmission de la foi",
+        "Richesse, liberté et choix de vie"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-015",
+      "question": "Comment la liberté intérieure transforme-t-elle notre rapport aux richesses et au statut ?",
+      "axes": [
+        "Liberté intérieure et autorité féminine",
+        "Richesse, liberté et choix de vie"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-016",
+      "question": "Comment le dialogue entre science et foi aide-t-il à penser l’incertitude de l’avenir ?",
+      "axes": [
+        "Science et foi",
+        "Incertitude, avenir et espérance"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-017",
+      "question": "Comment la lumière symbolique et le solstice peuvent-ils nourrir une réflexion sur l’espérance et l’accueil ?",
+      "axes": [
+        "Éducation, lumière et solstice",
+        "Accueil, maternité et solidarité"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-018",
+      "question": "Que révèle la naissance du Christ sur le pouvoir administratif, la place des personnes marginalisées et l’hospitalité ?",
+      "axes": [
+        "Naissance, pauvreté et dignité humaine",
+        "Accueil, maternité et solidarité"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    },
+    {
+      "id": "Q-019",
+      "question": "Comment les familles et les institutions peuvent-elles protéger les enfants contre les abus de pouvoir ?",
+      "axes": [
+        "Protection des enfants et abus du pouvoir",
+        "Famille, autonomie et dialogue intergénérationnel"
+      ],
+      "relation": "rapprochement_thematique_non_calendaire",
+      "statut": "proposition_editoriale_a_valider",
+      "sources": [
+        "source:prototype-conversation"
+      ]
+    }
+  ],
+  "liaison_corpus": {
+    "cardinalite": "plusieurs-a-plusieurs",
+    "cles": [
+      "theme_id",
+      "passage_id"
+    ],
+    "passage_id": "fourni par le corpus externe",
+    "champs_optionnels": [
+      "pertinence",
+      "type_lien",
+      "statut_validation",
+      "langue",
+      "note_contextuelle"
+    ],
+    "liens_valides": []
+  }
+}

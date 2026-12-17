@@ -1,0 +1,72 @@
+{
+  "kind": "charte_participation_et_contexte",
+  "version": "1.0",
+  "id": "CHARTE-LIEUX-SACRES",
+  "statut": "proposition_editoriale_a_valider",
+  "sources": [
+    "source:charte-contexte-conversation"
+  ],
+  "preambule": "Rendre accessible le patrimoine intellectuel et spirituel catholique dans le lieu sacré, favoriser la rencontre, l’écoute et le discernement, sans modifier la liturgie. Universalité de l’accueil, pluralité des contextes, unité des règles de respect.",
+  "invariants": [
+    {
+      "id": "ART-01",
+      "titre": "Accueil universel",
+      "texte": "Toute personne est bienvenue indépendamment de son origine, couleur de peau, sexe, identité ou expression de genre, orientation sexuelle, religion, convictions, condition sociale ou handicap. Aucun test de foi pour écouter ou lire hors liturgie. Les mêmes règles s’appliquent à tous.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-02",
+      "titre": "Caractère sacré",
+      "texte": "Les activités ont lieu dans l’église, dans un espace autorisé, distinct de la liturgie. Respect du mobilier, des symboles, des zones réservées et des personnes. Tenue décente selon des critères explicites, proportionnés et uniformes ; vêtements religieux et expression de genre ne sont pas en eux-mêmes des motifs d’exclusion.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-03",
+      "titre": "Contexte annoncé",
+      "texte": "Annoncer avant l’activité le format, la posture à l’égard de la foi, le public, les sujets sensibles, le degré de contradiction, les règles de parole et la modération. Ne pas changer de régime sans nouvelle annonce et choix libre.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-04",
+      "titre": "Communion dans la foi",
+      "texte": "Dans les rencontres affirmatives, les croyances ne sont pas soumises à une confrontation. On peut écouter sans y adhérer. Aucun témoignage de foi obligatoire.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-05",
+      "titre": "Liberté du questionnement",
+      "texte": "Dans les rencontres critiques annoncées, les interprétations, doctrines et affirmations historiques ou scientifiques peuvent être questionnées avec respect, sans attaque personnelle ni harcèlement. Les échanges ne constituent pas un enseignement officiel de l’Église.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-06",
+      "titre": "Intégrité du corpus",
+      "texte": "Aux heures paires, seuls les textes du corpus autorisé peuvent être lus. Annoncer auteur, œuvre et passage ; ne pas falsifier ni tronquer de manière trompeuse. Choix libre parmi les extraits admissibles en lien avec le thème, sans commentaire personnel ni interruption. Aucun texte externe présumé disponible.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-07",
+      "titre": "Accès des enfants",
+      "texte": "Chaque plage précise enfants bienvenus, enfants admis sous conditions ou adultes seulement (18 ans et plus dans ce prototype). Les restrictions dépendent du traitement, de l’intensité et de la sensibilité du sujet, pas de l’identité des personnes. Un enfant accompagné peut rester lorsque le contexte le permet.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-08",
+      "titre": "Parole et écoute",
+      "texte": "Silence dans la nef pendant les lectures. Aux heures impaires, entrées, sorties et discussions libres à voix modérée dans les espaces désignés de l’église. Pas de débat imposé, de propagande partisane, d’intimidation, d’interruption ou de propos déshumanisants. Conserver un espace de recueillement.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-09",
+      "titre": "Liberté et vie privée",
+      "texte": "Écouter sans prendre la parole, sans révéler ses croyances ni son expérience personnelle. Quitter librement et discrètement si nécessaire, y compris pendant une lecture. Aucune captation sans consentement approprié.",
+      "modifiable_par_rating": false
+    },
+    {
+      "id": "ART-10",
+      "titre": "Responsabilité et sécurité",
+      "texte": "Un responsable applique les règles au comportement, non à l’identité ; avertissement, pause ou exclusion proportionnée si nécessaire. Prévoir accessibilité, protection des mineurs, gestion des conflits, sorties et urgences. Les célébrations et obligations pastorales ont priorité.",
+      "modifiable_par_rating": false
+    }
+  ]
+}

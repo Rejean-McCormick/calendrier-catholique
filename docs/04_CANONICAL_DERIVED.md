@@ -1,0 +1,2 @@
+# Canon et dérivés
+Les JSON enregistrés dans canon/domain et canon/epistemic sont les charges natives de ce projet (canon de projet, non canon doctrinal). Le catalogue de sources documente leur provenance. L'index v9 et les engagements logiques sont produits par l'Authoring Kit. Les vues AI et fichiers de découverte sont dérivés ; aucune projection annuelle datée n'est livrée. Les dates d'exécution technique dans des métadonnées éventuelles ne sont pas des dates liturgiques.

@@ -1,0 +1,14 @@
+{
+  "kind": "statut_editorial",
+  "statut": "proposition_editoriale_a_valider",
+  "autorite": "aucune approbation ecclésiastique ni admission de domaine déclarée",
+  "notes": [
+    "Les thèmes sont des propositions et non des prescriptions liturgiques.",
+    "Les repères quotidiens du prototype ne sont pas tous vérifiés individuellement.",
+    "Les références ajoutées ont pour repère bibliographique une table canadienne historique de 1992, remplacée en 2009 ; vérifier avec le lectionnaire en vigueur.",
+    "Les références sont des repères, pas le lectionnaire complet.",
+    "Aucune date civile ni règle de calcul d’occurrence n’est attribuée au temporal.",
+    "Les fêtes fixes susceptibles de transfert conservent leur date nominale ; le transfert relève du calendrier externe.",
+    "La charte, les ratings et les plages horaires sont des propositions de fonctionnement hors liturgie. Les ratings automatiques par libellé exigent validation selon les textes réellement choisis, le public et la modération. Aucun horaire d’ouverture effectif ni approbation canonique ou juridique n’est affirmé."
+  ]
+}
